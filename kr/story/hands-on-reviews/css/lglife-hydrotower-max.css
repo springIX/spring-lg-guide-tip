@@ -1,0 +1,565 @@
+#lglife-hydrotower-max {
+    --red: #db3437;
+    --ink: #191c1f;
+    --muted: #646669;
+    --panel: #f8f8f8;
+    color: var(--ink);
+    background: #fff;
+    font-family: Pretendard, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    letter-spacing: -0.02em;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+
+#lglife-hydrotower-max *,
+#lglife-hydrotower-max *::before,
+#lglife-hydrotower-max *::after {
+    box-sizing: border-box;
+}
+
+#lglife-hydrotower-max :is(h1, h2, h3, h4, p, ul, blockquote) {
+    margin: 0;
+    padding: 0;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+#lglife-hydrotower-max ul {
+    list-style: none;
+}
+
+#lglife-hydrotower-max img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+#lglife-hydrotower-max :is(a, summary, .video-toggle):focus-visible {
+    outline: 2px solid #015fcb;
+    outline-offset: 4px;
+}
+
+#lglife-hydrotower-max .content-wide {
+    width: min(1380px, calc(100% - 40px));
+    margin-inline: auto;
+}
+
+#lglife-hydrotower-max .header-copy {
+    padding: 80px 20px 72px;
+    text-align: center;
+}
+
+#lglife-hydrotower-max .eyebrow {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 4px 18px;
+    border-radius: 4px;
+    color: var(--red);
+    background: #fbebeb;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.68;
+}
+
+#lglife-hydrotower-max h1 {
+    font-size: clamp(36px, 4vw, 50px);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+#lglife-hydrotower-max h1 span {
+    white-space: nowrap;
+}
+
+#lglife-hydrotower-max .header-kicker {
+    margin-top: 12px;
+    color: #444;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+#lglife-hydrotower-max .header-description {
+    max-width: 850px;
+    margin: 28px auto 0;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+#lglife-hydrotower-max .header-description p + p {
+    margin-top: 10px;
+}
+
+#lglife-hydrotower-max :is(h2, h3, .header-kicker, .header-description p) {
+    text-wrap: balance;
+}
+
+#lglife-hydrotower-max :is(.summary-list li, blockquote, .feature-copy p, .faq-link span) {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+}
+
+#lglife-hydrotower-max .mobile-break {
+    display: none;
+}
+
+#lglife-hydrotower-max .hero-visual {
+    display: block;
+    width: min(1920px, 100%);
+    margin-inline: auto;
+}
+
+#lglife-hydrotower-max .hero-visual img,
+#lglife-hydrotower-max .feature-media img {
+    width: 100%;
+}
+
+#lglife-hydrotower-max .page-content {
+    display: grid;
+    gap: 100px;
+    padding-block: 100px 120px;
+}
+
+#lglife-hydrotower-max h2 {
+    margin-bottom: 60px;
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+}
+
+#lglife-hydrotower-max .sec-summary h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+#lglife-hydrotower-max .summary-list {
+    display: grid;
+    justify-content: center;
+    gap: 8px;
+    padding: 48px clamp(24px, 6vw, 80px);
+    border-radius: 30px;
+    background: var(--panel);
+}
+
+#lglife-hydrotower-max .summary-list li {
+    position: relative;
+    padding-left: 22px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+#lglife-hydrotower-max .summary-list li::before {
+    position: absolute;
+    top: 0.62em;
+    left: 0;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+    content: "";
+}
+
+#lglife-hydrotower-max .section-title p,
+#lglife-hydrotower-max .story-kicker {
+    margin-bottom: 8px;
+    color: var(--red);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+#lglife-hydrotower-max .section-title p {
+    text-align: center;
+}
+
+#lglife-hydrotower-max .review-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(32px, 6vw, 80px);
+    min-height: 306px;
+    padding: 32px clamp(24px, 6vw, 80px);
+    border-radius: 30px;
+    background: var(--panel);
+}
+
+#lglife-hydrotower-max .reviewer-image {
+    flex: 0 0 auto;
+    width: 180px;
+    border-radius: 50%;
+}
+
+#lglife-hydrotower-max .review-content {
+    max-width: 832px;
+    min-width: 0;
+}
+
+#lglife-hydrotower-max h3 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+#lglife-hydrotower-max .keyword-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+}
+
+#lglife-hydrotower-max .keyword-list li {
+    padding: 4px 12px;
+    border: 1px solid var(--red);
+    border-radius: 40px;
+    color: var(--red);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+#lglife-hydrotower-max .review-content blockquote {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #d9d9d9;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+#lglife-hydrotower-max .story-item,
+#lglife-hydrotower-max .feature-item {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(24px, 4vw, 60px);
+}
+
+#lglife-hydrotower-max .story-item {
+    align-items: center;
+    max-width: 1140px;
+    margin-inline: auto;
+}
+
+#lglife-hydrotower-max .story-item + .story-item {
+    margin-top: 64px;
+}
+
+#lglife-hydrotower-max .story-item:nth-of-type(even) .story-photo {
+    grid-column: 2;
+    grid-row: 1;
+    object-position: center bottom;
+}
+
+#lglife-hydrotower-max .story-photo {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 16px;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+#lglife-hydrotower-max .story-copy h3 {
+    font-size: clamp(24px, 3vw, 36px);
+}
+
+#lglife-hydrotower-max .story-copy blockquote {
+    padding-left: 16px;
+    border-left: 2px solid #d9d9d9;
+    color: #444;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#lglife-hydrotower-max :is(.story-copy blockquote, .feature-copy) p + p {
+    margin-top: 8px;
+}
+
+#lglife-hydrotower-max .feature-list {
+    padding: clamp(24px, 4vw, 50px);
+    border-radius: 30px;
+    background: var(--panel);
+}
+
+#lglife-hydrotower-max .feature-item {
+    align-items: start;
+}
+
+#lglife-hydrotower-max .feature-item + .feature-item {
+    margin-top: 50px;
+    padding-top: 50px;
+    border-top: 1px solid #d9d9d9;
+}
+
+#lglife-hydrotower-max .feature-media {
+    display: block;
+    overflow: hidden;
+    width: 100%;
+    border-radius: 16px;
+}
+
+#lglife-hydrotower-max .feature-video {
+    position: relative;
+    aspect-ratio: 796 / 488;
+    background: #191c1f;
+}
+
+#lglife-hydrotower-max .feature-video--mood-lighting {
+    aspect-ratio: 1380 / 720;
+}
+
+#lglife-hydrotower-max .feature-video video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#lglife-hydrotower-max .video-toggle {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent url("../img/lglife-hydrotower-max/ic32_animation_play.svg") center / 24px no-repeat;
+    font-size: 0;
+    cursor: pointer;
+}
+
+#lglife-hydrotower-max .video-toggle[data-playing="true"] {
+    background-image: url("../img/lglife-hydrotower-max/ic32_animation_pause.svg");
+}
+
+#lglife-hydrotower-max .feature-copy {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+#lglife-hydrotower-max .feature-notice {
+    margin-top: 32px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#lglife-hydrotower-max :is(.notice-copy, .notice-detail li) {
+    position: relative;
+    padding-left: 10px;
+}
+
+#lglife-hydrotower-max :is(.notice-copy, .notice-detail li)::before {
+    position: absolute;
+    left: 0;
+    content: "*";
+}
+
+#lglife-hydrotower-max .feature-notice summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    margin-top: 6px;
+    font-weight: 700;
+    list-style: none;
+    cursor: pointer;
+}
+
+#lglife-hydrotower-max summary::-webkit-details-marker {
+    display: none;
+}
+
+#lglife-hydrotower-max .feature-notice summary::after,
+#lglife-hydrotower-max .faq-link::after {
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    content: "";
+}
+
+#lglife-hydrotower-max :is(details[open] .show-label, details:not([open]) .hide-label) {
+    display: none;
+}
+
+#lglife-hydrotower-max details[open] summary::after {
+    transform: rotate(225deg);
+}
+
+#lglife-hydrotower-max .notice-detail {
+    margin-top: 12px;
+}
+
+#lglife-hydrotower-max .notice-detail h4 {
+    font-size: inherit;
+    font-weight: 700;
+    line-height: inherit;
+}
+
+#lglife-hydrotower-max .notice-detail ul + h4 {
+    margin-top: 16px;
+}
+
+#lglife-hydrotower-max .sec-footer-cta {
+    padding-block: 100px;
+    background: #fff;
+}
+
+#lglife-hydrotower-max .faq-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1280px;
+    min-height: 137px;
+    padding: 40px;
+    border-radius: 10px;
+    color: var(--ink);
+    background: #fdf3f3;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+#lglife-hydrotower-max .faq-link strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #b00200;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+#lglife-hydrotower-max .faq-link::after {
+    flex: 0 0 8px;
+    transform: rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+    #lglife-hydrotower-max .pc-break {
+        display: none;
+    }
+
+    #lglife-hydrotower-max .mobile-break {
+        display: revert;
+    }
+
+    #lglife-hydrotower-max .header-copy {
+        padding: 60px 20px 44px;
+    }
+
+    #lglife-hydrotower-max h1 {
+        font-size: clamp(21px, 6.4vw, 36px);
+    }
+
+    #lglife-hydrotower-max :is(.header-kicker, .header-description) {
+        font-size: 16px;
+    }
+
+    #lglife-hydrotower-max .header-description {
+        margin-top: 16px;
+    }
+
+    #lglife-hydrotower-max .page-content {
+        gap: 60px;
+        padding-block: 60px 80px;
+    }
+
+    #lglife-hydrotower-max h2 {
+        margin-bottom: 32px;
+        font-size: clamp(21px, 6.2vw, 24px);
+    }
+
+    #lglife-hydrotower-max .sec-summary h2 {
+        margin-bottom: 32px;
+        font-size: 24px;
+    }
+
+    #lglife-hydrotower-max :is(.summary-list, .review-card, .feature-list) {
+        padding: 24px 20px;
+        border-radius: 8px;
+    }
+
+    #lglife-hydrotower-max .summary-list li {
+        padding-left: 16px;
+        font-size: 14px;
+    }
+
+    #lglife-hydrotower-max .review-card {
+        flex-direction: column;
+        gap: 24px;
+        min-height: 0;
+        padding-block: 32px;
+        text-align: center;
+    }
+
+    #lglife-hydrotower-max .reviewer-image {
+        width: 80px;
+    }
+
+    #lglife-hydrotower-max :is(.keyword-list li, .review-content blockquote, .story-copy blockquote, .feature-copy) {
+        font-size: 14px;
+    }
+
+    #lglife-hydrotower-max .keyword-list {
+        justify-content: center;
+        gap: 6px;
+    }
+
+    #lglife-hydrotower-max .keyword-list li {
+        padding: 2px 10px;
+    }
+
+    #lglife-hydrotower-max :is(.story-item, .feature-item) {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    #lglife-hydrotower-max .story-item:nth-of-type(even) .story-photo {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    #lglife-hydrotower-max .story-item + .story-item {
+        margin-top: 40px;
+    }
+
+    #lglife-hydrotower-max h3 {
+        margin-bottom: 12px;
+        font-size: 20px;
+    }
+
+    #lglife-hydrotower-max .feature-item + .feature-item {
+        margin-top: 32px;
+        padding-top: 32px;
+    }
+
+    #lglife-hydrotower-max .feature-notice {
+        margin-top: 20px;
+        font-size: 11px;
+    }
+
+    #lglife-hydrotower-max .feature-notice summary {
+        font-size: 12px;
+    }
+
+    #lglife-hydrotower-max .sec-footer-cta {
+        padding-block: 56px;
+    }
+
+    #lglife-hydrotower-max .faq-link {
+        min-height: 0;
+        padding: 24px 20px;
+        font-size: 14px;
+    }
+
+    #lglife-hydrotower-max .faq-link strong {
+        font-size: 16px;
+    }
+}
