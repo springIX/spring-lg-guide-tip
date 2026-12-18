@@ -20,12 +20,14 @@
     <c:import url="/WEB-INF/jsp/common/includes/jsDefault.jsp" charEncoding="utf-8" />
     <script type="text/javascript" src="https://www.lge.co.kr/kr/story/js/kiosk-check.js"></script>
     <!-- kiosk 관련 gnb, link 처리 -->
-</head>
-<body>
     <style>
         /* 실제로는 숨김처리 되는 요소입니다. */
         .blind { background-color: red !important; }
     </style>
+</head>
+
+<body>
+
 
 <!-- CMS 등록 내용 -->
     <script src="/kr/story/js/swiper-bundle-v11.min.js"></script>
@@ -99,6 +101,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "하이드로타워 Max와 하이드로타워는 가습청정, 가습, 공기청정 모드를 각각 선택하여 사용할 수 있으며, 하이드로에센셜은 가습 기능만 제공합니다. ■ 제품별 기능 사용 범위 • 하이드로타워 Max / 하이드로타워 - 가습 청정 모드: 가습과 공기청정 기능을 동시에 사용합니다. - 가습 모드: 가습기로만 사용합니다. - 공기청정 모드: 공기청정기로만 사용합니다. * 하이드로타워 Max는 AI 가습 알고리즘과 온습도 센서가 공간 크기와 온도를 판단해 최적의 습도로 제어하는 'AI 가습 기능'을 지원합니다. • 하이드로에센셜 - 공기청정 기능은 지원하지 않습니다. - 청정 가습 필터가 먼지 유입을 막아 내부를 위생적으로 유지하며, 하이드로타워와 동일한 가습 방식이 탑재되어 있습니다. ■ 포근 가습 기능 • 포근 가습은 하이드로타워 Max, 하이드로타워, 하이드로에센셜 전 모델에 탑재된 기능입니다. • 일반 가습기와 달리 실내 온도가 거의 떨어지지 않도록 유지하여, 춥고 건조한 겨울철에도 포근한 환경을 조성해 줍니다. 사용 환경에 맞는 최적의 제품을 비교해 보세요. 나에게 맞는 가습기 찾아보기"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "LG 가습기 전기료는 한 달에 얼마나 나오나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "하루 8시간 사용 기준, LG 가습기의 한 달 전기료(전력량 요금 추정치)는 가습 방식에 따라 차이가 납니다. ■ 왜 가습 방식에 따라 전기료가 다른가요? • 정수가습기·가습 공기청정기(정수복합식): 정수 필터로 거른 물을 100℃로 가열 살균해 위생적으로 가습합니다. 다만 물을 가열하는 과정이 있어 소비전력이 상대적으로 높습니다. • 자연기화 가습기: 젖은 디스크에 팬으로 바람을 보내 수분을 자연 증발시키는 방식으로, 미세수분으로 공간을 가습합니다. 물을 가열하지 않아 소비전력이 상대적으로 낮습니다. ■ 제품별 소비전력과 한 달 예상 전기료 (하루 8시간 기준) 가습 방식 제품명 (모델명) 소비전력 한 달 전기요금 가습 공기청정기 하이드로타워 Max (HY856RNAA, HY856RSAA) 660W 약 3만 4천 원 정수 가습기 하이드로타워 (HY706RSUA, HY706RWUA) 395W 약 2만 원 정수 가습기 하이드로에센셜 (HY505RWLA) 350W 약 1만 8천 원 자연기화 가습기 HW500DAS 14W 약 700원 자연기화 가습기 HW300BBB 9W 약 500원 * 하이드로타워 Max, 하이드로타워, 하이드로에센셜은 전력 소비가 가장 큰 포근가습 모드를 터보로 하루 8시간 30일간 사용했을 때 기준으로 계산한 예상 금액입니다. * 자연기화 가습기 2개 모델은 최대 소비전력 기준으로 하루 8시간 30일간 사용했을 때를 계산한 예상 금액입니다. * 기존 사용량과 제품 추가 사용량을 합산한 월 총 사용량이 201~400kWh인 가정(누진 2구간, 214.6원/kWh)을 기준으로 한 전력량 요금 단순 추정치입니다. * 계산방식: 소비전력(kW) × 하루 8시간 × 30일 × 214.6원 * 기본요금, 기후환경요금, 연료비조정요금, 부가가치세, 전력산업기반기금은 포함하지 않았습니다. * 실제 요금은 사용 환경, 운전 모드, 가정별 전력 사용량과 누진 구간 등에 따라 달라질 수 있습니다. * 각 가습 방식에 대한 자세한 시험 결과 및 성능 인증 정보는 제품별 상세페이지를 참고해 주세요."
       }
     },
     {
@@ -502,6 +512,96 @@
 </div>
 </div>
                         <div class="machine-faq__item">
+                            <button type="button" class="machine-faq__title" aria-expanded="false"
+                                aria-controls="humidifier-answer-electricity-cost">
+                                <span class="blind">질문</span> <span>Q. LG 가습기 전기료는 한 달에 얼마나 나오나요?</span>
+                            </button>
+                            <div class="machine-faq__content" id="humidifier-answer-electricity-cost">
+                                <span class="blind">답변</span>
+                                <p>하루 8시간 사용 기준, LG 가습기의 한 달 전기료(전력량 요금 추정치)는 가습 방식에 따라 차이가 납니다.</p>
+                                <br>
+                                <p class="machine-faq__note-heading"><strong>■ 왜 가습 방식에 따라 전기료가 다른가요?</strong></p>
+                                <ul class="machine-faq__note-list">
+                                    <li><span class="machine-faq__note-marker">•</span>
+                                        <p>정수가습기·가습 공기청정기(정수복합식): 정수 필터로 거른 물을 100℃로 가열 살균해 위생적으로 가습합니다.<br> 다만 물을 가열하는 과정이 있어 소비전력이 상대적으로 높습니다.</p>
+                                    </li>
+                                    <li><span class="machine-faq__note-marker">•</span>
+                                        <p>자연기화 가습기: 젖은 디스크에 팬으로 바람을 보내 수분을 자연 증발시키는 방식으로, 미세수분으로 공간을 가습합니다.<br> 물을 가열하지 않아 소비전력이 상대적으로 낮습니다.</p>
+                                    </li>
+                                </ul>
+                                <br>
+                                <p class="machine-faq__note-heading" id="humidifier-electricity-table-caption"><strong>■ 제품별 소비전력과 한 달 예상 전기료 (하루 8시간 기준)</strong></p>
+                                <div class="machine-faq__table-wrap" tabindex="0" role="region"
+                                    aria-labelledby="humidifier-electricity-table-caption">
+                                    <table aria-labelledby="humidifier-electricity-table-caption">
+                                        <thead>
+                                            <tr>
+                                                <th scope="col">가습 방식</th>
+                                                <th scope="col">제품명 (모델명)</th>
+                                                <th scope="col">소비전력</th>
+                                                <th scope="col">한 달 전기요금</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>가습 공기청정기</td>
+                                                <th scope="row">하이드로타워 Max<br> (HY856RNAA, HY856RSAA)</th>
+                                                <td>660W</td>
+                                                <td>약 3만 4천 원</td>
+                                            </tr>
+                                            <tr>
+                                                <td>정수 가습기</td>
+                                                <th scope="row">하이드로타워<br> (HY706RSUA, HY706RWUA)</th>
+                                                <td>395W</td>
+                                                <td>약 2만 원</td>
+                                            </tr>
+                                            <tr>
+                                                <td>정수 가습기</td>
+                                                <th scope="row">하이드로에센셜<br> (HY505RWLA)</th>
+                                                <td>350W</td>
+                                                <td>약 1만 8천 원</td>
+                                            </tr>
+                                            <tr>
+                                                <td>자연기화 가습기</td>
+                                                <th scope="row">HW500DAS</th>
+                                                <td>14W</td>
+                                                <td>약 700원</td>
+                                            </tr>
+                                            <tr>
+                                                <td>자연기화 가습기</td>
+                                                <th scope="row">HW300BBB</th>
+                                                <td>9W</td>
+                                                <td>약 500원</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <ul class="machine-faq__note-list">
+                                    <li><span class="machine-faq__note-marker">*</span>
+                                        <p>하이드로타워 Max, 하이드로타워, 하이드로에센셜은 전력 소비가 가장 큰 포근가습 모드를 터보로 하루 8시간 30일간 사용했을 때 기준으로 계산한 예상 금액입니다.</p>
+                                    </li>
+                                    <li><span class="machine-faq__note-marker">*</span>
+                                        <p>자연기화 가습기 2개 모델은 최대 소비전력 기준으로 하루 8시간 30일간 사용했을 때를 계산한 예상 금액입니다.</p>
+                                    </li>
+                                    <li><span class="machine-faq__note-marker">*</span>
+                                        <p>기존 사용량과 제품 추가 사용량을 합산한 월 총 사용량이 201~400kWh인 가정(누진 2구간, 214.6원/kWh)을 기준으로 한 전력량 요금 단순 추정치입니다.</p>
+                                    </li>
+                                    <li><span class="machine-faq__note-marker">*</span>
+                                        <p>계산방식: 소비전력(kW) × 하루 8시간 × 30일 × 214.6원</p>
+                                    </li>
+                                    <li><span class="machine-faq__note-marker">*</span>
+                                        <p>기본요금, 기후환경요금, 연료비조정요금, 부가가치세, 전력산업기반기금은 포함하지 않았습니다.</p>
+                                    </li>
+                                    <li><span class="machine-faq__note-marker">*</span>
+                                        <p>실제 요금은 사용 환경, 운전 모드, 가정별 전력 사용량과 누진 구간 등에 따라 달라질 수 있습니다.</p>
+                                    </li>
+                                    <li><span class="machine-faq__note-marker">*</span>
+                                        <p>각 가습 방식에 대한 자세한 시험 결과 및 성능 인증 정보는 제품별 상세페이지를 참고해 주세요.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                            </div>
+                            <div class="machine-faq__item">
                             <button type="button" class="machine-faq__title" aria-expanded="false">
                                 <span class="blind">질문</span> <span>Q. 가습할 때 나오는 수증기는 가까이 있을 경우 뜨거워서 위험하지 않나요?</span>
                             </button>

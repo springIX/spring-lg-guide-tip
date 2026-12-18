@@ -116,9 +116,19 @@ if (cookies != null) {
       }
     }
   </style>
+<!-- 카운터탑 숨김 버전: 원본 요소를 유지해 기존 탭 인덱스를 보존합니다. -->
+<style>
+.dishwasher-hide-countertop .recommend-list > li:nth-child(4),
+.dishwasher-hide-countertop .section03 .choice-btn-wrap:nth-child(4),
+.dishwasher-hide-countertop .countertop-content,
+.dishwasher-hide-countertop #choice-panel05,
+.dishwasher-hide-countertop .section03-notice .choice-notice-list:nth-child(4),
+.dishwasher-hide-countertop .installation-cost-guide__group--countertop{display:none!important}
+.dishwasher-hide-countertop .recommend-list > li:nth-child(3){margin-right:0}
+</style>
 </head>
 
-<body>
+<body class="dishwasher-hide-countertop">
 
   <c:import url="/WEB-INF/jsp/common/includes/googleBodyScript.jsp" charEncoding="utf-8" />
 
@@ -172,6 +182,30 @@ if (cookies != null) {
           <video class="mo-only" autoplay loop muted src="/kr/story/user-guide/images/dishwashers-install-guide/video_main_visual_mo.mp4"></video>
         </div>
         <p class="main__disclaimer" aria-hidden="true">* 소비자의 이해를 돕기 위해 연출된 이미지이며, 제품별 색상 및 스펙은 다를 수 있습니다.</p>
+<style>
+.lge-geo-summary-a,.lge-geo-summary-a *{box-sizing:border-box}
+.lge-geo-summary-a{width:100%;margin-top:40px;padding:0 20px;background:#fff;font-family:Pretendard,sans-serif;word-break:keep-all}
+.lge-geo-summary-a__panel{display:flex;justify-content:space-between;gap:40px;width:100%;max-width:1260px;margin:0 auto;padding:40px;border-radius:24px;background:#f5f4f2}
+.lge-geo-summary-a__title{flex:0 1 420px;min-width:0;margin:0;color:#000!important;font-size:24px;font-weight:600;line-height:1.6;word-break:keep-all}
+.lge-geo-summary-a__copy{flex:0 1 590px;min-width:0}
+.lge-geo-summary-a__copy p{margin:0;color:#000!important;font-size:18px;font-weight:400;line-height:1.6;word-break:keep-all}
+.lge-geo-summary-a__copy p+p{margin-top:8px}
+@media(max-width:768px){.lge-geo-summary-a{margin-top:24px}
+.lge-geo-summary-a__panel{display:block;padding:24px;border-radius:16px}
+.lge-geo-summary-a__title{font-size:16px}
+.lge-geo-summary-a__copy{margin-top:20px}
+.lge-geo-summary-a__copy p{font-size:14px}
+}
+</style>
+<section class="lge-geo-summary-a" aria-label="페이지 핵심 요약">
+<div class="lge-geo-summary-a__panel">
+<h2 class="lge-geo-summary-a__title">이 페이지는 LG 디오스 식기세척기의 설치 방법과 주의사항에 대해 안내합니다.</h2>
+<div class="lge-geo-summary-a__copy">
+<p>설치 유형별 설치 공간 확보 기준, 급수·배수·전원 연결 조건,<br class="pc-only"> 설치 환경에 따른 유의사항을 상세히 다룹니다.</p>
+<p>빌트인형, 프리스탠딩형, 카운터탑형 등 다양한 라인업 중<br class="pc-only"> 주방 구조와 설치 조건에 맞는 모델을 확인해보세요.</p>
+</div>
+</div>
+</section>
         <!-- // 250715 수정 -->
       </section>
 
@@ -182,17 +216,20 @@ if (cookies != null) {
             <h3 class="main-tit">식기세척기 타입별로 <br class="m-show"><span class="txt-red main-tit">설치가이드를</span> 확인해보세요.
             </h3>
           </div>
+          <style>
+            .section02 .recommend-wrap .dishwasher-type-cards li p .recommend-condition{font-weight:700}
+          </style>
           <div class="recommend-wrap animate__animated animate__fadeInup">
-            <ul class="recommend-list" role="tablist">
+            <ul class="recommend-list dishwasher-type-cards" role="tablist">
               <li class="on">
                 <div class="btn-recommend" role="tab" tabindex="0" aria-selected="true">
                   <div class="img-wrap">
                     <img src="/kr/story/user-guide/images/dishwashers-install-guide/recommend-list01.png" alt="">
                   </div>
-                  <strong class="main-txt"><span>빌트인 전용</span><br>걸레받이 없는 모델</strong>
-                  <p><em>일반 걸레받이용 (150mm)</em><br>빌트인 전용은 싱크대의 높이와 깊이에 맞게 빌트인이 가능한
+                  <strong class="main-txt"><span>빌트인 전용</span><br>일반 걸레받이용 (150mm)</strong>
+                  <p><em class="recommend-condition">싱크대 걸레받이가 120mm를 초과한다면</em><br>빌트인 전용은 싱크대의 높이와 깊이에 맞게 빌트인이 가능한
                     모델입니다.</p>
-                  <p><span class="point-color">&#8251; 해당 모델 : DU*로 시작하는 모델</span></p>
+                  <p><span class="point-color">&#8251; 해당 모델 : DU*로 시작하는 모델<br>예: DUE6BGE</span></p>
                 </div>
               </li>
               <li>
@@ -200,10 +237,10 @@ if (cookies != null) {
                   <div class="img-wrap">
                     <img src="/kr/story/user-guide/images/dishwashers-install-guide/recommend-list04.png" alt="">
                   </div>
-                  <strong class="main-txt"><span>빌트인 전용</span><br>걸레받이 없는 모델</strong>
-                  <p><em>낮은 걸레받이용 (100mm)</em><br>빌트인 전용은 싱크대의 높이와 깊이에 맞게 빌트인이 가능한
+                  <strong class="main-txt"><span>빌트인 전용</span><br>낮은 걸레받이용 (100mm)</strong>
+                  <p><em class="recommend-condition">싱크대 걸레받이가 120mm 이하라면</em><br>빌트인 전용은 싱크대의 높이와 깊이에 맞게 빌트인이 가능한
                     모델입니다.</p>
-                  <p><span class="point-color">&#8251; 해당 모델 : DE*로 시작하는 모델</span></p>
+                  <p><span class="point-color">&#8251; 해당 모델 : DE*로 시작하는 모델<br>예: DEE6BGE</span></p>
                 </div>
               </li>
               <li>
@@ -211,10 +248,10 @@ if (cookies != null) {
                   <div class="img-wrap">
                     <img src="/kr/story/user-guide/images/dishwashers-install-guide/recommend-list02.png" alt="">
                   </div>
-                  <strong class="main-txt"><span>프리스탠딩 겸용</span><br>걸레받이 있는 모델</strong>
-                  <p>프리스탠딩 겸용은 싱크대에 빌트인 하지 않고 별도로도 설치가 가능한 모델입니다.<br>(싱크대 걸레받이 절단 시
+                  <strong class="main-txt"><span>프리스탠딩 겸용</span><br>단독 설치 가능</strong>
+                  <p><em class="recommend-condition">싱크대에 넣지 않고 쓰고 싶다면</em><br>프리스탠딩 겸용은 싱크대에 빌트인 하지 않고 별도로도 설치가 가능한 모델입니다.<br>(싱크대 걸레받이 절단 시
                     빌트인으로 설치하는 것도 가능함)</p>
-                  <p><span class="point-color">&#8251; 해당 모델 : DF*로 시작하는 모델</span></p>
+                  <p><span class="point-color">&#8251; 해당 모델 : DF*로 시작하는 모델<br>DFCF* 제외</span></p>
                 </div>
               </li>
               <li>
@@ -224,7 +261,7 @@ if (cookies != null) {
                       alt="싱크대 위에 설치하는 카운터 탑 전용 식기세척기">
                   </div>
                   <strong class="main-txt main-txt--single">카운터 탑 전용</strong>
-                  <p>카운터 탑 전용은 싱크대에 빌트인 하지 않고<br class="pc-show">
+                  <p><em class="recommend-condition">싱크대 위에 올려놓고 쓰고 싶다면</em><br>카운터 탑 전용은 싱크대에 빌트인 하지 않고<br class="pc-show">
                     싱크대 위에 올려놓고 사용할 수 있는<br class="pc-show">
                     모델입니다.</p>
                   <p><span class="point-color">&#8251; 해당 모델 : DFCF*로 시작하는 모델</span></p>
@@ -242,15 +279,13 @@ if (cookies != null) {
 
               <ul class="main-txt">
                 <li><span>&#42;걸레받이 높이가 <span class="main-txt txt-red">120mm 초과</span>하는
-                    경우, <span class="main-txt txt-red">빌트인 전용 중 일반 걸레받이용 제품(DUB****)
-                      권장</span></span></li>
+                    경우, <span class="main-txt txt-red">빌트인 전용 중 일반 걸레받이용 제품 권장 (DU*, 예: DUE6BGE)</span></span></li>
                 <li><span>&#42;걸레받이 높이가 <span class="main-txt txt-red">120mm 이하</span>인
-                    경우, <span class="main-txt txt-red">빌트인 전용 중 낮은 걸레받이용 제품(DEB****)
-                      권장</span></span></li>
+                    경우, <span class="main-txt txt-red">빌트인 전용 중 낮은 걸레받이용 제품 권장 (DE*, 예: DEE6BGE)</span></span></li>
               </ul>
 
               <ul class="main-txt">
-                <li>&#42;프리스탠딩 겸용 제품(DFB****)은 걸레받이 높이에 상관없이 설치가 가능하나, 걸레받이 절단이 필요함</li>
+                <li>&#42;프리스탠딩 겸용 제품(DF*)은 걸레받이 높이에 상관없이 설치가 가능하나, 걸레받이 절단이 필요함 (카운터 탑 전용 DFCF* 제외)</li>
                 <li>&#42;식기세척기 높이 조절하여 설치할 경우(빌트인 전용 최대 60mm, 프리스탠딩 겸용 최대 30mm), 조절된 제품
                   높이만큼 걸레받이 높이 기준이 변경됨</li>
               </ul>
@@ -258,18 +293,11 @@ if (cookies != null) {
               <ul class="detail-list">
                 <li>
                   <div>
-                    <img src="/kr/story/user-guide/images/dishwashers-install-guide/detail01.png" alt="프리스탠딩">
-                  </div>
-                  <h5 class="main-txt">프리스탠딩</h5>
-                  <p class="sub-txt font-regular txt-darkgrey">(걸레받이 제거)</p>
-                </li>
-                <li>
-                  <div>
                     <img src="/kr/story/user-guide/images/dishwashers-install-guide/detail02.png"
                       alt="빌트인 전용 - 일반 걸레받이용 (150mm)">
                   </div>
                   <h5 class="main-txt">빌트인 전용<br>일반 걸레받이용 <br class="m-show">(150mm)</h5>
-                  <p class="sub-txt font-regular txt-darkgrey">(걸레받이 유지)</p>
+                  <p class="sub-txt font-regular txt-darkgrey">(싱크대 걸레받이 유지)</p>
                 </li>
                 <li>
                   <div>
@@ -277,7 +305,14 @@ if (cookies != null) {
                       alt="빌트인 전용 - 낮은 걸레받이용 (100mm)">
                   </div>
                   <h5 class="main-txt">빌트인 전용<br>낮은 걸레받이용 <br class="m-show">(100mm)</h5>
-                  <p class="sub-txt font-regular txt-darkgrey">(걸레받이 유지)</p>
+                  <p class="sub-txt font-regular txt-darkgrey">(싱크대 걸레받이 유지)</p>
+                </li>
+                <li>
+                  <div>
+                    <img src="/kr/story/user-guide/images/dishwashers-install-guide/detail01.png" alt="프리스탠딩">
+                  </div>
+                  <h5 class="main-txt">프리스탠딩</h5>
+                  <p class="sub-txt font-regular txt-darkgrey">(싱크대 걸레받이 제거)</p>
                 </li>
               </ul>
             </div>

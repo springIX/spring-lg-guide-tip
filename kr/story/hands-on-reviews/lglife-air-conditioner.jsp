@@ -141,10 +141,10 @@
                   <p class="panel-kicker fx-fade-up" data-fade-delay="0">REVIEW</p>
                   <h4 class="panel-title fx-fade-up" data-fade-delay="60">전자신문 기자가 말하는 <br class="mo-only">구독 케어서비스</h4>
                   <div class="gray-box fx-fade-up" data-fade-delay="120">
-                    <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/panel-img01.png" art="">
+                    <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/panel-img01.png" alt="수첩을 든 기자 일러스트">
                     <div class="gray-txt-box">
-                      <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/double-quotation01.png" art="" class="quotation01">
-                      <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/double-quotation02.png" art="" class="quotation02">
+                      <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/double-quotation01.png" alt="" class="quotation01">
+                      <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/double-quotation02.png" alt="" class="quotation02">
                       <h5>
                         평소에도 꼼꼼하게 관리해 왔다고 생각했는데, <br>전문가의 케어는 다르더군요.
                       </h5>
@@ -156,12 +156,12 @@
                     <div class="care-process-contents fx-fade-up" data-fade-delay="60">
                       <div class="care-process-item">
                         <div class="img-box">
-                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process01.png" art="" class="care-process-img01">
-                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process02.png" art="" class="care-process-img02">
-                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process03.png" art="" class="care-process-img03">
-                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process04.png" art="" class="care-process-img04">
-                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process05.png" art=""class="care-process-img05">
-                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process06.png" art="" class="care-process-img06">
+                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process01.png" alt="" class="care-process-img01">
+                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process02.png" alt="" class="care-process-img02">
+                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process03.png" alt="" class="care-process-img03">
+                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process04.png" alt="" class="care-process-img04">
+                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process05.png" alt="" class="care-process-img05">
+                          <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/care-process06.png" alt="" class="care-process-img06">
                         </div>
                         <ul class="txt-box">
                           <li>전문 케어 매니저의 방문</li>
@@ -174,7 +174,7 @@
                       </div>
                       <picture>
                         <source media="(max-width: 767px)" srcset="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/line_m.png" />
-                        <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/line.png" art="" class="care-process-line" />
+                        <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/line.png" alt="" class="care-process-line" />
                       </picture>
                     </div>
                   </div>
@@ -507,11 +507,11 @@
             <div class="guide-box">
               <a href="https://www.lge.co.kr/care-solutions/rentalService-aboutcare">
                 <p>케어서비스 알아보기</p>
-                <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/arrow-btn.svg">
+                <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/arrow-btn.svg" alt="">
               </a>
               <a href="https://www.lge.co.kr/category/care-solutions/air-conditioner">
                 <p>에어컨 구독 시작하기</p>
-                <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/arrow-btn.svg">
+                <img src="https://www.lge.co.kr/kr/story/hands-on-reviews/img/lglife-air-conditioner/arrow-btn.svg" alt="">
               </a>
             </div>
             <div class="call-box">

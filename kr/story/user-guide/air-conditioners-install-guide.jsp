@@ -19,7 +19,7 @@
 			<meta name="keywords" content="LG, LG전자, 에어컨, 휘센 에어컨, 휘센, LG에어컨, 에어컨 설치, 스탠드형 에어컨, 벽걸이 에어컨, 창호형 에어컨, 이동식 에어컨">
 			<meta name="description" content="LG 에어컨과 사계절에어컨을 설치하는 방법을 확인해 보세요. 에어컨 유형별 설치 방법과 고객 설치 사례, 자주 하는 질문을 알아보세요.">
 			<meta content="NOODP, NOYDIR" name="robots">
-			<link rel="canonical" href="canonical">
+			<link rel="canonical" href="https://www.lge.co.kr/story/user-guide/air-conditioners-install-guide">
 			<title>구매 전 알아두면 좋은 에어컨 설치가이드 | 설치가이드 | 가이드 | 스토리 | LG전자</title>
 
 			<meta property="fb:app_id" content="562434687259858">
@@ -34,6 +34,186 @@
 			<meta name="twitter:site" content="">
 			<meta name="google-site-verification" content="kOHWY1Aua-UxMNrWwT8TnUIdw8mSZAog6615Iwc1e4w">
 			<meta content="#a50034" name="theme-color">
+			<script type="application/ld+json">
+              {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.lge.co.kr/story/user-guide/air-conditioners-install-guide#webpage",
+      "url": "https://www.lge.co.kr/story/user-guide/air-conditioners-install-guide",
+      "name": "에어컨 설치 추가비용 안내",
+      "description": "LG 에어컨과 사계절에어컨을 설치하는 방법을 확인해 보세요. 에어컨 유형별 설치 방법과 고객 설치 사례, 자주 하는 질문을 알아보세요."
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.lge.co.kr/story/user-guide/air-conditioners-install-guide#article",
+      "headline": "에어컨 설치 추가비용 안내",
+      "description": "LG 에어컨과 사계절에어컨을 설치하는 방법을 확인해 보세요. 에어컨 유형별 설치 방법과 고객 설치 사례, 자주 하는 질문을 알아보세요.",
+      "image": "https://www.lge.co.kr/kr/upload/admin/storyThumbnail/air-conditioners-install-guide-thumb-266x200_20241011_135501.png",
+      "author": {
+        "@type": "Organization",
+        "name": "LG전자"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LG전자"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "에어컨 설치 가이드"
+      },
+      "video": {
+        "@id": "https://www.lge.co.kr/story/user-guide/air-conditioners-install-guide#video"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.lge.co.kr/#organization",
+      "name": "LG전자",
+      "url": "https://www.lge.co.kr",
+      "logo": "https://www.lge.co.kr/kr/common/footer/logo_84.png",
+      "sameAs": [
+        "https://www.instagram.com/lgelectronics_kr",
+        "https://www.youtube.com/channel/UCrIAnDo3VuWex3fywkGpB1g",
+        "https://www.facebook.com/theLGstory"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.lge.co.kr/story/user-guide/air-conditioners-install-guide#video",
+      "name": "스탠드형 에어 컨이 거실을 시원하게 만드는 것을 표현한 영상",
+      "embedUrl": "https://www.lge.co.kr/kr/story/user-guide/video/air-conditioners-install-guide/tab02-main-pc.mp4",
+      "url": "https://www.lge.co.kr/kr/story/user-guide/video/air-conditioners-install-guide/tab02-main-pc.mp4"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.lge.co.kr/story/user-guide/air-conditioners-install-guide#howto",
+      "name": "이동식 에어컨 설치 방법",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "text": "창틀과 창문에 단열재 결합",
+          "name": "Step 1."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "설치판 양쪽 끝에 연결 클립 결합",
+          "name": "Step 2."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "창틀에 설치판 결합",
+          "name": "Step 3."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "창문 높이에 맞게 설치판 길이 조절",
+          "name": "Step 4."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "설치판 밀착",
+          "name": "Step 5."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "창문 고정",
+          "name": "Step 6."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "배기호스 결합하여 설치 완료",
+          "name": "Step 7.",
+          "image": "https://www.lge.co.kr/kr/story/user-guide/video/air-conditioners-install-guide/mv_guide_Sub_07.mp4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "배기 호스와 흡기 호스를 결합하여 설치 완료",
+          "name": "Step 7.",
+          "image": "https://www.lge.co.kr/kr/story/user-guide/video/air-conditioners-install-guide/mv_guide_Sub_Dual_07.mp4"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.lge.co.kr/story/user-guide/air-conditioners-install-guide#faqpage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "사전 답사 가능한 제품은 어떤 건가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사전 답사는 냉난방기(사계절), 아트쿨, 시그니처 에어컨 제품만 가능합니다. 냉난방기 제품은 난방 기능 사용 시 실외기에서 물이 발생하므로 발생한 물이 배수구를 통하여 바로 배수가 되는 구조로 설치되어야 하오니 정확한 판단이 필요하신 경우 (무료) 사전답사를 신청해주세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "사전 답사 신청은 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "구입 매장이나 온라인 구매 페이지 내 구매 요청 시 사전답사 예약 신청 항목을 선택하시면 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "일반배관이랑 매립배관, 뭐가 다른 거죠? 꼭 확인해야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "일반배관과 매립배관은 배관 형태에 따른 차이가 있어요. 배관이 외부로 노출되어 있다면 일반배관, 벽체에 매립되어 있다면 매립배관이에요. 살고 계신 곳이 신축 아파트이시라면 매립배관, 구축이거나 단독주택이시라면 일반배관일 확률이 높아요. 실외기를 설치해야 하는 스탠드, 조합 벽걸이 구매 시 주거 환경이 일반배관인지 매립배관인지 확인이 필요합니다. 일반배관의 경우 모델명이 숫자 '1'이나 '2'로 끝이 나고 매립배관 모델은 제품 이름 옆에 따로 ‘매립배관’이라고 표기가 되어있으며 모델명이 'M'으로 끝납니다. 이와 같이 모델명도 다르므로 주문 모델과 실제 주거 환경이 다를 경우 설치가 불가하거나 불필요한 추가 비용이 발생할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "우리 집이 일반배관인지 매립배관인지 확인이 어려운 경우 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "일반적으로 아파트의 경우 관리사무소에 문의 시 알 수 있으며 가까운 매장에서 상담을 하여 알 수도 있습니다. (단, 설치 방문 이력이 없는 주택가 이거나 지역일 경우 확인이 어려울 수 있습니다.)"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "모든 스탠드 에어컨은 벽걸이와 같이 설치할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기본적으로 스탠드 에어컨은 벽걸이와 조합을 하여 출시를 합니다. 그러므로 모든 스탠드 에어컨은 벽걸이와 같이 설치 가능하며 하나의 실외기로 두 개의 에어컨을 작동하게 됩니다. 단, 일부 구 모델이나 냉난방기 중 일부 모델은 상황에 따라 벽걸이와 조합이 안될 수 있습니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://www.lge.co.kr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "스토리",
+          "item": "https://www.lge.co.kr/story"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "user guide",
+          "item": "https://www.lge.co.kr/story/user-guide"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "에어컨 설치 추가비용 안내",
+          "item": "https://www.lge.co.kr/story/user-guide/air-conditioners-install-guide"
+        }
+      ]
+    }
+  ]
+}
+            </script>
+
 			<link rel="shortcut icon" href="/lg5-common/images/favicon.ico">
 			<!--공통-->
 			<link rel="stylesheet" href="/lg5-common/css/reset.min.css" />
@@ -48,7 +228,7 @@
 			<!--<link rel="stylesheet" href="css/airconditional.css">-->
 			<!--<link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>-->
 			<link rel="stylesheet" href="/kr/story/user-guide/css/swiper-bundle.min.css" />
-			<link rel="stylesheet" href="/kr/story/user-guide/css/air-conditioners-install-guide/airconditional.css">
+			<link rel="stylesheet" href="/kr/story/user-guide/css/air-conditioners-install-guide/airconditional.css?v=20261110-piping-07">
 			<link rel="stylesheet" href="/kr/images/common/pdp_cost_guide/css/pdp_cost_guide.css">
 
 
@@ -135,6 +315,35 @@
 						<p class="main__disclaimer">※ 모든 에어컨 제품은 설치기사가 설치해 드리며 설치환경에 따라 추가 비용이 발생할 수 있습니다.</p>
 						<!-- // 250715 수정 2차 수정 경로 변경-->
 					</section>
+                        
+                    <!-- 써머리 추가 -->
+<style>
+.lge-geo-summary-a,.lge-geo-summary-a *{box-sizing:border-box}
+.lge-geo-summary-a{width:100%;padding:82px 20px 0;background:#fff;font-family:Pretendard,sans-serif;word-break:keep-all}
+.lge-geo-summary-a__panel{display:flex;justify-content:space-between;gap:40px;width:100%;max-width:1260px;margin:0 auto;padding:40px;border-radius:24px;background:#f5f4f2}
+.lge-geo-summary-a__title{flex:0 1 420px;min-width:0;margin:0;color:#000!important;font-size:24px;font-weight:600;line-height:1.6;word-break:keep-all}
+.lge-geo-summary-a__copy{flex:0 1 590px;min-width:0}
+.lge-geo-summary-a__copy p{margin:0;color:#000!important;font-size:18px;font-weight:400;line-height:1.6;word-break:keep-all}
+.lge-geo-summary-a__copy p+p{margin-top:8px}
+@media(max-width:768px){
+.lge-geo-summary-a{padding-top:12%;}
+.lge-geo-summary-a__panel{display:block;padding:24px;border-radius:16px}
+.lge-geo-summary-a__title{font-size:16px}
+.lge-geo-summary-a__copy{margin-top:20px}
+.lge-geo-summary-a__copy p{font-size:14px}
+}
+</style>
+<section class="lge-geo-summary-a" aria-label="페이지 핵심 요약">
+<div class="lge-geo-summary-a__panel">
+<h1 class="lge-geo-summary-a__title">이 페이지는 LG 휘센 에어컨 및 사계절에어컨의 <br class="mo-only">설치 방법과 <br class="pc-only">주의사항에 대해 안내합니다.</h1>
+<div class="lge-geo-summary-a__copy">
+<p>제품 유형별 설치 공간 확보 기준, 일반배관과 <br class="mo-only">매립배관의 구분 방법, <br class="pc-only">기본 설치 범위 및 환경에 따른 <br class="mo-only">추가 비용 산정 기준을 상세히 다룹니다.</p>
+<p>스탠드형 에어컨, 이동식 에어컨, 벽걸이형 에어컨, <br class="mo-only">창호형 에어컨, 액자형 에어컨 등 <br class="pc-only">다양한 라인업 중 <br class="mo-only">사용자의 주거 환경과 설치 조건에 맞는 모델을 <br class="mo-only">확인해보세요.</p>
+</div>
+</div>
+</section>
+<!-- // 써머리 추가 -->
+                        
 					<!--section02 설치가이드-->
 					<section class="con-box section02 animate__animated animate__fadeIn">
 						<div class="txt-cont">
@@ -412,7 +621,11 @@
 																			alt="벽걸이형 에어컨이 설치되어 있고, 배관이 벽을 따라 정리됨" style="margin-bottom: 4.48%;">
 																		<img src="/kr/story/user-guide/images/air-conditioners-install-guide/general-plumbing02.png"
 																			alt="실외기와 연결된 여러 개의 에어컨 배관이 벽을 통해 실내로 연결됨">
-																		<span>※ 배관형태 참고 이미지</span><br>
+																		<div class="wall-piping-examples">
+  <figure class="wall-piping-example"><figcaption>전원선 노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-general-piping-power-exposed.png" alt="일반배관으로 설치된 벽걸이 에어컨의 전원선 노출 모습" width="530" height="354"></figure>
+  <figure class="wall-piping-example"><figcaption>전원선 미노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-general-piping-power-concealed.png" alt="일반배관으로 설치된 벽걸이 에어컨의 전원선 미노출 모습" width="530" height="354"></figure>
+</div>
+<span>※ 배관형태 참고 이미지</span><br>
 																		<span>※ 타공 : 벽체에 구멍을 뚫는 작업</span>
 																		<ul class="plumbingMethod">
 																			<li>1. 배관 노출 방식
@@ -448,7 +661,11 @@
 																			alt="실내 벽에 설치된 벽걸이형 에어컨" style="margin-bottom: 4.48%;">
 																		<img src="/kr/story/user-guide/images/air-conditioners-install-guide/landfill-plumbing02.png"
 																			alt="실외기와 연결된 배관 및 벽면 통과 부위">
-																		<span>※ 배관형태 참고 이미지</span><br>
+																		<div class="wall-piping-examples">
+  <figure class="wall-piping-example"><figcaption>전원선 노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-embedded-piping-power-exposed.png" alt="매립배관으로 설치된 벽걸이 에어컨의 전원선 노출 모습" width="530" height="354"></figure>
+  <figure class="wall-piping-example"><figcaption>전원선 미노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-embedded-piping-power-concealed.png" alt="매립배관으로 설치된 벽걸이 에어컨의 전원선 미노출 모습" width="530" height="354"></figure>
+</div>
+<span>※ 배관형태 참고 이미지</span><br>
 																		<span>※ 타공 : 벽체에 구멍을 뚫는 작업</span>
 																		<ul class="plumbingMethod">
 																			<li>1. 배관 노출 방식
@@ -501,7 +718,7 @@
 																	</thead>
 																	<tbody>
 																		<tr>
-																			<td class="tableTit">
+																			<td class="tableTit" rowspan="2">
 																				배관형태<br>
 																				참고 이미지
 																			</td>
@@ -522,6 +739,20 @@
 																					alt="실외기와 연결된 배관 및 벽면 통과 부위">
 																			</td>
 																		</tr>
+<tr class="wall-piping-examples-row">
+<td class="wall-piping-examples-cell tableImg">
+<div class="wall-piping-examples wall-piping-examples--row">
+<figure class="wall-piping-example"><figcaption>전원선 노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-general-piping-power-exposed.png" alt="일반배관으로 설치된 벽걸이 에어컨의 전원선 노출 모습" width="530" height="354"></figure>
+<figure class="wall-piping-example"><figcaption>전원선 미노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-general-piping-power-concealed.png" alt="일반배관으로 설치된 벽걸이 에어컨의 전원선 미노출 모습" width="530" height="354"></figure>
+</div>
+</td>
+<td class="wall-piping-examples-cell tableImg tableLast">
+<div class="wall-piping-examples wall-piping-examples--row">
+<figure class="wall-piping-example"><figcaption>전원선 노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-embedded-piping-power-exposed.png" alt="매립배관으로 설치된 벽걸이 에어컨의 전원선 노출 모습" width="530" height="354"></figure>
+<figure class="wall-piping-example"><figcaption>전원선 미노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-embedded-piping-power-concealed.png" alt="매립배관으로 설치된 벽걸이 에어컨의 전원선 미노출 모습" width="530" height="354"></figure>
+</div>
+</td>
+</tr>
 																		<tr>
 																			<td class="tableTit">
 																				배관 노출 방식
@@ -2170,7 +2401,7 @@
 																				</thead>
 																				<tbody>
 																					<tr>
-																						<td class="tableTit">
+																						<td class="tableTit" rowspan="2">
 																							배관형태<br>
 																							참고 이미지
 																						</td>
@@ -2179,14 +2410,30 @@
 																								alt="벽걸이형 에어컨이 벽에 설치된 모습으로, 오른쪽에 배관이 벽을 통해 연결되어 있음. 빨간 점선이 표시된 부분은 배관의 연결 부위를 강조함.">
 																							<img src="/kr/story/user-guide/images/air-conditioners-install-guide/landfill-plumbing02-pc.png"
 																								alt="실외기와 실내 에어컨을 연결하는 배관이 여러 장면에서 강조된 이미지. 배관이 벽을 통해 실외로 나가는 모습과 벽에 설치된 보호 커버 등이 빨간 점선으로 강조됨.">
-																						</td>
+																						
+</td>
 																						<td class="tableImg tableLast">
 																							<img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-aircon02-pc.png"
 																								alt="벽에 설치된 벽걸이 에어컨 모습. 제품의 좌측에는 LG 로고와 10년 보증 마크">
 																							<img src="/kr/story/user-guide/images/air-conditioners-install-guide/general-plumbing02-pc.png"
 																								alt="에어컨 실외기 연결 배관 설치 모습. 배관이 벽을 통해 실외기로 연결되며, 각 연결 부위는 단열재로 감싸져 있음.">
-																						</td>
+																						
+</td>
 																					</tr>
+                                                        <tr class="wall-piping-examples-row">
+<td class="wall-piping-examples-cell tableImg">
+<div class="wall-piping-examples wall-piping-examples--row">
+<figure class="wall-piping-example"><figcaption>전원선 노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-general-piping-power-exposed.png" alt="일반배관으로 설치된 벽걸이 에어컨의 전원선 노출 모습" width="530" height="354"></figure>
+<figure class="wall-piping-example"><figcaption>전원선 미노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-general-piping-power-concealed.png" alt="일반배관으로 설치된 벽걸이 에어컨의 전원선 미노출 모습" width="530" height="354"></figure>
+</div>
+</td>
+<td class="wall-piping-examples-cell tableImg tableLast">
+<div class="wall-piping-examples wall-piping-examples--row">
+<figure class="wall-piping-example"><figcaption>전원선 노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-embedded-piping-power-exposed.png" alt="매립배관으로 설치된 벽걸이 에어컨의 전원선 노출 모습" width="530" height="354"></figure>
+<figure class="wall-piping-example"><figcaption>전원선 미노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-embedded-piping-power-concealed.png" alt="매립배관으로 설치된 벽걸이 에어컨의 전원선 미노출 모습" width="530" height="354"></figure>
+</div>
+</td>
+</tr>
 																					<tr>
 																						<td class="tableTit">
 																							배관 노출 방식
@@ -2254,7 +2501,12 @@
 																					alt="벽걸이형 에어컨이 벽에 설치된 모습으로, 오른쪽에 배관이 벽을 통해 연결되어 있음. 빨간 점선이 표시된 부분은 배관의 연결 부위를 강조함.">
 																				<img src="/kr/story/user-guide/images/air-conditioners-install-guide/general-plumbing02.png"
 																					alt="실외기와 실내 에어컨을 연결하는 배관이 여러 장면에서 강조된 이미지. 배관이 벽을 통해 실외로 나가는 모습과 벽에 설치된 보호 커버 등이 빨간 점선으로 강조됨.">
-																				<span>※ 배관형태 참고 이미지</span><br>
+																				
+<div class="wall-piping-examples">
+  <figure class="wall-piping-example"><figcaption>전원선 노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-general-piping-power-exposed.png" alt="일반배관으로 설치된 벽걸이 에어컨의 전원선 노출 모습" width="530" height="354"></figure>
+  <figure class="wall-piping-example"><figcaption>전원선 미노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-general-piping-power-concealed.png" alt="일반배관으로 설치된 벽걸이 에어컨의 전원선 미노출 모습" width="530" height="354"></figure>
+</div>
+<span>※ 배관형태 참고 이미지</span><br>
 																				<span>※ 타공 : 벽체에 구멍을 뚫는 작업</span>
 																				<ul class="plumbingMethod">
 																					<li>1. 배관 노출 방식
@@ -2290,7 +2542,12 @@
 																					alt="벽에 설치된 벽걸이 에어컨 모습. 제품의 좌측에는 LG 로고와 10년 보증 마크">
 																				<img src="/kr/story/user-guide/images/air-conditioners-install-guide/landfill-plumbing02.png"
 																					alt="에어컨 실외기 연결 배관 설치 모습. 배관이 벽을 통해 실외기로 연결되며, 각 연결 부위는 단열재로 감싸져 있음.">
-																				<span>※ 배관형태 참고 이미지</span><br>
+																				
+<div class="wall-piping-examples">
+  <figure class="wall-piping-example"><figcaption>전원선 노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-embedded-piping-power-exposed.png" alt="매립배관으로 설치된 벽걸이 에어컨의 전원선 노출 모습" width="530" height="354"></figure>
+  <figure class="wall-piping-example"><figcaption>전원선 미노출</figcaption><img src="/kr/story/user-guide/images/air-conditioners-install-guide/wall-embedded-piping-power-concealed.png" alt="매립배관으로 설치된 벽걸이 에어컨의 전원선 미노출 모습" width="530" height="354"></figure>
+</div>
+<span>※ 배관형태 참고 이미지</span><br>
 																				<span>※ 타공 : 벽체에 구멍을 뚫는 작업</span>
 																				<ul class="plumbingMethod">
 																					<li>1. 배관 노출 방식
@@ -4666,6 +4923,10 @@
 									<div id="stand-panel" role="tabpanel" aria-labelledby="stand-tab">
 										<div class="swiper mySwiper stand-slide">
 											<div class="swiper-wrapper">
+                                                <div class="swiper-slide">
+                                                    <img src="/kr/story/user-guide/images/air-conditioners-install-guide/slide-stand18.png"
+                                                        alt="숲이 보이는 통창 옆에 설치된 흰색 스탠드 에어컨과 베이지색 소파">
+                                                </div>
 												<div class="swiper-slide">
 													<img src="/kr/story/user-guide/images/air-conditioners-install-guide/slide-stand16.png"
 														alt="거실 한쪽에 설치된 슬림형 스탠드 에어컨">
@@ -4744,6 +5005,10 @@
 									<div id="wall-panel" role="tabpanel" aria-labelledby="wall-tab">
 										<div class="swiper mySwiper wall-slide">
 											<div class="swiper-wrapper">
+                                                <div class="swiper-slide">
+                                                    <img src="/kr/story/user-guide/images/air-conditioners-install-guide/slide-wall11.png"
+                                                        alt="밝은 베이지색 거실 벽에 설치된 흰색 벽걸이 에어컨과 소파">
+                                                </div>
 												<div class="swiper-slide">
 													<img src="/kr/story/user-guide/images/air-conditioners-install-guide/slide-wall06.png"
 														alt="벽에 부착된 흰색 에어컨이 있는 공간, 우드톤 가구와 장식품이 조화를 이루는 인테리어">
@@ -5469,6 +5734,133 @@
 								</div>
 							</section>
 						</div> -->
+                                        
+                        <style>
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid{display: grid; width: 100%; max-width: 1380px; margin-left: auto; margin-right: auto; gap: 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--1{grid-template-columns: minmax(0px, 1fr);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--2{grid-template-columns: repeat(2, minmax(0px, 1fr));}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--3{grid-template-columns: repeat(3, minmax(0px, 1fr));}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4{grid-template-columns: repeat(4, minmax(0px, 1fr));}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5{grid-template-columns: repeat(5, minmax(0px, 1fr));}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--10{grid-template-columns: repeat(2, minmax(0px, 1fr));}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-mobile-groups{width: 100%;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-mobile-group__title{margin: 60px 0px 30px; color: rgb(0, 0, 0); font-size: 20px; font-weight: 700; line-height: 1.5; letter-spacing: -0.4px; text-align: center;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-mobile-group:first-child .lge-faq-banner-mobile-group__title{margin-top: 0px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner{position: relative; display: flex; overflow: hidden; width: 100%; box-sizing: border-box; border-radius: 10px; color: rgb(0, 0, 0); text-decoration: none; font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner:hover{color: rgb(0, 0, 0); text-decoration: none;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic{min-height: 139px; align-items: center; justify-content: space-between; padding: 40px; background: var(--faq-bg,#fdf3f3);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic:hover{background: var(--faq-bg,#fdf3f3);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--image{min-height: 240px; align-items: center; padding: 32px 6.7%; background: center center / cover no-repeat rgb(247, 246, 244);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--image:hover{background-color: rgb(247, 246, 244);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--image::after{content: ""; position: absolute; inset: 0px; background: linear-gradient(90deg, rgba(247, 246, 244, 0.98) 0%, rgba(247, 246, 244, 0.76) 32%, rgba(247, 246, 244, 0) 64%);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner--basic,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5 .lge-faq-banner--basic{min-height: 162px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner--basic{padding: 40px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5 .lge-faq-banner--basic{padding: 24px 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5 .lge-faq-banner__title{align-items: flex-start; flex-direction: column;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5 .lge-faq-banner__icon{align-self: start;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner--image{min-height: 400px; padding: 32px 24px; align-items: flex-end;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner__copy{max-width: 78%;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__copy{position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; max-width: 55%;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__title{display: flex; align-items: center; gap: 6px; margin: 0px; color: var(--faq-accent,#b00200); font-size: 20px; font-weight: 700; line-height: 1.5; letter-spacing: -0.4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--image .lge-faq-banner__title{color: rgb(0, 0, 0); font-size: 24px; letter-spacing: -0.48px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__icon{position: relative; display: inline-block; flex: 0 0 auto; width: 27px; height: 21px; background: var(--faq-accent,#b00200); mask: url("https://www.lge.co.kr/kr/story/faq/images/faq-banner/faq-inquiry.svg") center center / contain no-repeat;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__icon::after{content: ""; position: absolute; top: 8px; left: 8px; width: 3px; height: 3px; border-radius: 50%; background: rgb(255, 255, 255); box-shadow: rgb(255, 255, 255) 4px 0px, rgb(255, 255, 255) 8px 0px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__description{color: rgb(25, 28, 31); font-size: 15px; font-weight: 700; line-height: 1.5; letter-spacing: -0.3px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--image .lge-faq-banner__description{color: rgb(0, 0, 0); font-size: 18px; font-weight: 500; letter-spacing: -0.36px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__chevron{position: relative; z-index: 1; flex: 0 0 auto; width: 6px; height: 12px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__cta{display: inline-flex; align-items: center; gap: 10px; min-height: 39px; padding: 6px 26px 6px 32px; border-radius: 400px; background: rgb(0, 0, 0); color: rgb(255, 255, 255); font-size: 18px; font-weight: 500; line-height: 1.5;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__cta img{width: 6px; height: 11px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile{width: 350px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile.lge-faq-banner--basic{min-height: 118px; padding: 24px 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile.lge-faq-banner--image{min-height: 160px; padding: 24px; background-size: cover !important; background-position: center center !important;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile.lge-faq-banner--image::after{background: linear-gradient(90deg, rgba(247, 246, 244, 0.98) 0%, rgba(247, 246, 244, 0.8) 46%, rgba(247, 246, 244, 0) 77%);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__copy{gap: 4px; max-width: 226px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile.lge-faq-banner--image .lge-faq-banner__copy{gap: 16px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__title{font-size: 16px; letter-spacing: -0.32px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile.lge-faq-banner--image .lge-faq-banner__title{font-size: 14px; letter-spacing: -0.28px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__description{font-size: 12px; font-weight: 400; letter-spacing: -0.24px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile.lge-faq-banner--image .lge-faq-banner__description{font-size: 12px; font-weight: 500; letter-spacing: -0.24px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__icon{width: 22px; height: 18px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__icon::after{top: 7px; left: 6px; width: 2.5px; height: 2.5px; border-radius: 50%; background: rgb(255, 255, 255); box-shadow: rgb(255, 255, 255) 3.5px 0px, rgb(255, 255, 255) 7px 0px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__chevron{width: 6px; height: 12px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__cta{min-height: 30px; padding: 5px 14px 5px 20px; font-size: 12px; font-weight: 700;}
+@media (min-width: 768px) and (max-width: 1379px) {#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--pc{width: calc(100% - 40px);}}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--mobile{width: calc(100% - 40px); max-width: none;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--mobile .lge-faq-banner--mobile{width: 100%;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner{box-sizing: border-box;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic:is(:hover, :focus, :focus-visible, :active, .active),#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic2:is(:hover, :focus, :focus-visible, :active, .active){background-color: var(--faq-bg,#fdf3f3) !important;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--image:is(:hover, :focus, :focus-visible, :active, .active){background-color: rgb(247, 246, 244) !important;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__icon,#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__icon{flex: 0 0 32px; width: 32px; height: 32px; background: var(--faq-icon,#191e1e);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__icon::after,#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__icon::after{top: 12px; left: 9px; width: 4px; height: 4px; border-radius: 50%; background: rgb(255, 255, 255); box-shadow: rgb(255, 255, 255) 5px 0px, rgb(255, 255, 255) 10px 0px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__plp-icon{position: relative; display: inline-block; flex: 0 0 23px; width: 23px; height: 23px; align-self: center;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__plp-icon img{position: absolute; top: -16.418px; left: -16.414px; display: block; width: 78px; height: 78px; max-width: none;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5 .lge-faq-banner__plp-icon,#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic2 .lge-faq-banner__plp-icon{align-self: flex-start;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__title-text{color: inherit; font: inherit;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--pc .lge-faq-banner__description{font-weight: 500;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic .lge-faq-banner__copy{max-width: calc(100% - 24px);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--image{height: 240px; padding: 32px; background-image: var(--faq-image); background-size: var(--faq-image-size); background-position: var(--faq-image-position);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--image::after{display: block; pointer-events: none; background: var(--faq-image-overlay,none);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--image .lge-faq-banner__copy{max-width: 290px; gap: 12px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--1 .lge-faq-banner--pc.lge-faq-banner--image{padding-left: 92px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner--image{height: 400px; padding: 32px; align-items: flex-start;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner--image .lge-faq-banner__copy{max-width: 100%;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--1 .lge-faq-banner--pc.lge-faq-banner--basic,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--2 .lge-faq-banner--pc.lge-faq-banner--basic,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--3 .lge-faq-banner--pc.lge-faq-banner--basic{min-height: 139px; padding: 40px; border-radius: 12px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner--pc.lge-faq-banner--basic{min-height: 158px; padding: 40px; border-radius: 12px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--1 .lge-faq-banner--pc .lge-faq-banner__copy,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--2 .lge-faq-banner--pc .lge-faq-banner__copy,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--3 .lge-faq-banner--pc .lge-faq-banner__copy{gap: 8px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner--pc .lge-faq-banner__copy{gap: 4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--1 .lge-faq-banner--pc .lge-faq-banner__description,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--2 .lge-faq-banner--pc .lge-faq-banner__description,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--3 .lge-faq-banner--pc .lge-faq-banner__description,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner--pc .lge-faq-banner__description{font-size: 14px; font-weight: 500; letter-spacing: -0.28px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--1 .lge-faq-banner--pc .lge-faq-banner__chevron,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--2 .lge-faq-banner--pc .lge-faq-banner__chevron,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--3 .lge-faq-banner--pc .lge-faq-banner__chevron,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--4 .lge-faq-banner--pc .lge-faq-banner__chevron,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--10 .lge-faq-banner--pc .lge-faq-banner__chevron{width: 16px; height: 16px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5 .lge-faq-banner--pc.lge-faq-banner--basic{min-height: 236px; padding: 40px; border-radius: 12px; align-items: flex-start; justify-content: flex-start; flex-direction: column; gap: 16px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__copy{width: 100%; max-width: 100%; gap: 8px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__title{gap: 4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__description{font-size: 14px; font-weight: 500; letter-spacing: -0.28px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--10 .lge-faq-banner--pc.lge-faq-banner--basic,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--10 .lge-faq-banner--pc.lge-faq-banner--basic2{min-height: 137px; padding: 40px; border-radius: 12px; align-items: center; justify-content: space-between; flex-direction: row; gap: 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--10 .lge-faq-banner--pc .lge-faq-banner__copy{width: auto; max-width: calc(100% - 36px); gap: 4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--10 .lge-faq-banner--pc .lge-faq-banner__title{align-items: center; flex-direction: row; gap: 4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--10 .lge-faq-banner--pc .lge-faq-banner__icon{align-self: auto;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--10 .lge-faq-banner--pc .lge-faq-banner__description{font-size: 14px; font-weight: 500; letter-spacing: -0.28px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic2{min-height: 236px; padding: 40px; border-radius: 12px; align-items: flex-start; justify-content: flex-start; flex-direction: column; gap: 16px; background: var(--faq-bg,#fdf3f3);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic2:hover{background: var(--faq-bg,#fdf3f3);}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic2 .lge-faq-banner__copy{width: 100%; max-width: 100%; gap: 8px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic2 .lge-faq-banner__title{align-items: flex-start; flex-direction: column; gap: 4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic2 .lge-faq-banner__icon{align-self: start;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--basic2 .lge-faq-banner__description{font-size: 14px; font-weight: 500; letter-spacing: -0.28px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__basic-cta{position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 4px; color: rgb(25, 28, 31); font-size: 16px; font-weight: 700; line-height: 1.5; letter-spacing: -0.16px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__basic-cta img{display: block; width: 16px; height: 16px; object-fit: contain;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__tablet-chevron{display: none; position: relative; z-index: 1; flex: 0 0 auto; width: 16px; height: 16px; object-fit: contain;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner__cta{box-sizing: border-box; margin-top: 6px; flex-shrink: 0;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile.lge-faq-banner--image{height: 160px; min-height: 160px; padding: 24px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__chevron{width: 16px; height: 16px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile.lge-faq-banner--image .lge-faq-banner__copy{max-width: 200px; gap: 6px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner--mobile .lge-faq-banner__cta{margin-top: 6px;}
+@media (min-width: 750px) and (max-width: 1380px) {#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack.lge-faq-banner-grid--5{grid-template-columns: minmax(0px, 1fr); gap: 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack.lge-faq-banner-grid--10{grid-template-columns: minmax(0px, 1fr); gap: 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack.lge-faq-banner-grid--5 .lge-faq-banner--pc.lge-faq-banner--basic,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack.lge-faq-banner-grid--5 .lge-faq-banner--pc.lge-faq-banner--basic2{min-height: 137px; padding: 40px; border-radius: 12px; align-items: center; justify-content: space-between; flex-direction: row; gap: 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack.lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__copy{width: auto; max-width: calc(100% - 36px); gap: 4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack.lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__description br{display: none;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack.lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__title{align-items: flex-end; flex-direction: row; gap: 4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack.lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__icon{align-self: auto;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack .lge-faq-banner__basic-cta{display: none;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-stack .lge-faq-banner__tablet-chevron{display: block; margin-left: auto;}}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview.lge-faq-banner-grid--5{grid-template-columns: minmax(0px, 1fr); gap: 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview.lge-faq-banner-grid--10{grid-template-columns: minmax(0px, 1fr); gap: 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview.lge-faq-banner-grid--5 .lge-faq-banner--pc.lge-faq-banner--basic,#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview.lge-faq-banner-grid--5 .lge-faq-banner--pc.lge-faq-banner--basic2{min-height: 137px; padding: 40px; border-radius: 12px; align-items: center; justify-content: space-between; flex-direction: row; gap: 20px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview.lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__copy{width: auto; max-width: calc(100% - 36px); gap: 4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview.lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__description br{display: none;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview.lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__title{align-items: flex-end; flex-direction: row; gap: 4px;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview.lge-faq-banner-grid--5 .lge-faq-banner--pc .lge-faq-banner__icon{align-self: auto;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview .lge-faq-banner__basic-cta{display: none;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-grid--tablet-preview .lge-faq-banner__tablet-chevron{display: block; margin-left: auto;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-responsive__pc{width: 100%; max-width: 1380px; margin-left: auto; margin-right: auto; box-sizing: border-box;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-responsive__mobile{display: none; width: 100%; margin-left: auto; margin-right: auto; box-sizing: border-box;}
+@media (max-width: 767px) {#lge-faq-banner-9g7n0cdk .lge-faq-banner-responsive__pc{display: none;}
+#lge-faq-banner-9g7n0cdk .lge-faq-banner-responsive__mobile{display: block;}}
+</style>
+<div id="lge-faq-banner-9g7n0cdk" class="lge-faq-banner-scope"><div class="lge-faq-banner-responsive"><div class="lge-faq-banner-responsive__pc" style="width:100%;max-width:1380px;margin-left:auto;margin-right:auto;box-sizing:border-box;padding-top:80px;padding-bottom:80px"><div class="lge-faq-banner-grid lge-faq-banner-grid--1 lge-faq-banner-grid--pc" style="max-width:1380px">
+  <a class="lge-faq-banner lge-faq-banner--basic lge-faq-banner--pc" href="https://www.lge.co.kr/category/air-conditioners" style="--faq-bg:#edf5f4;--faq-accent:#2b4f4d;--faq-icon:#185a52;"><span class="lge-faq-banner__copy"><strong class="lge-faq-banner__title"><span class="lge-faq-banner__plp-icon" aria-hidden="true"><img src="https://www.lge.co.kr/kr/story/faq/images/faq-banner/go_plp.svg" alt=""></span><span class="lge-faq-banner__title-text">에어컨 제품 바로가기</span></strong><span class="lge-faq-banner__description">에어컨, 원하는 제품을 한눈에 찾아보세요.</span></span><img class="lge-faq-banner__chevron" src="https://www.lge.co.kr/kr/story/faq/images/faq-banner/icon_arrow.svg" alt=""></a>
+</div></div><div class="lge-faq-banner-responsive__mobile" style="width:100%;margin-left:auto;margin-right:auto;box-sizing:border-box;padding-top:60px;padding-bottom:60px"><div class="lge-faq-banner-grid lge-faq-banner-grid--1 lge-faq-banner-grid--mobile">
+  <a class="lge-faq-banner lge-faq-banner--basic lge-faq-banner--mobile" href="https://www.lge.co.kr/category/air-conditioners" style="--faq-bg:#edf5f4;--faq-accent:#2b4f4d;--faq-icon:#185a52;"><span class="lge-faq-banner__copy"><strong class="lge-faq-banner__title"><span class="lge-faq-banner__plp-icon" aria-hidden="true"><img src="https://www.lge.co.kr/kr/story/faq/images/faq-banner/go_plp.svg" alt=""></span><span class="lge-faq-banner__title-text">에어컨 제품 바로가기</span></strong><span class="lge-faq-banner__description">에어컨, 원하는 제품을 한눈에 찾아보세요.</span></span><img class="lge-faq-banner__chevron" src="https://www.lge.co.kr/kr/story/faq/images/faq-banner/icon_arrow.svg" alt=""></a>
+</div></div></div></div>
 					</div>
 				</div>
 				<!-- 컨텐츠 끝 -->

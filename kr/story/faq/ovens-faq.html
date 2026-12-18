@@ -4,411 +4,530 @@
     <meta charset='utf-8'>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <title>Page Title</title>
-    <link rel="stylesheet" href="../assets/css/faq-common.css">
+    <title>광파오븐 FAQ</title>
+    <link href="https://www.lge.co.kr/lg5-common/css/components/KRP0016.min.css?v=20210930" type="text/css"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="https://www.lge.co.kr/lg5-common/./images/favicon.ico" />
+    <link rel="stylesheet" href="https://www.lge.co.kr/lg5-common/css/reset.min.css" />
+    <link rel="stylesheet" href="https://www.lge.co.kr/lg5-common/css/app.min.css" />
+    <script src="//code.jquery.com/jquery.min.js"></script>
+    <script src="//code.jquery.com/ui/jquery-ui-git.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jQuery-viewport-checker/1.8.8/jquery.viewportchecker.min.js">
+    </script>
+    <script src="https://www.lge.co.kr/kr/story/hands-on-reviews/js/life-style-gram-view/swiper.min.js"></script>
+    <c:import url="/WEB-INF/jsp/common/includes/googleHeaderScript.jsp" charEncoding="utf-8" />
+    <c:import url="/WEB-INF/jsp/common/includes/jsDefault.jsp" charEncoding="utf-8" />
+    <script type="text/javascript" src="https://www.lge.co.kr/kr/story/js/kiosk-check.js"></script>
 </head>
+
 <body>
     <style>
         /* 실제로는 숨김처리 되는 요소입니다. */
-        .blind { background-color: red !important; }
+        .blind {
+            background-color: red !important;
+        }
     </style>
 
-<!-- CMS 등록 내용 -->
-    <!-- schema -->
-
-    <!-- schema //-->
+    <!-- CMS 등록 내용 -->
+    <script type="application/ld+json">
+                            {
+                              "@context": "https://schema.org",
+                              "@type": "FAQPage",
+                              "mainEntity": [
+                                {
+                                  "@type": "Question",
+                                  "name": "광파오븐과 일반 직화오븐의 차이점은 무엇인가요? 광파오븐의 장점도 궁금해요.",
+                                  "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "광파오븐은 광파(라이트 웨이브)와 전자레인지 기능을 결합한 제품 으로, 빛과 전자파, 열을 함께 사용해 음식을 빠르고 고르게 조리합니다. 일반 직화오븐은 열선이나 불꽃 같은 직화 열원을 이용해 음식을 조리하며, 주로 베이킹, 구이, 로스트 요리 등에 적합한 전통적인 방식의 오븐입니다. LG 디오스 광파오븐은 하나의 기기로 에어프라이어, 전자레인지, 오븐, 스팀 조리 등 다양한 기능을 제공해 주방 공간을 효율적으로 활용할 수 있다는 점이 가장 큰 장점이며, 전자파와 광파를 결합한 조리 방식 덕분에 일반 직화오븐보다 조리 시간이 빠르며, 데우기나 해동 같은 간단한 작업에서도 효율적입니다."
+                                  }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "다양한 모드가 있다고 하던데, 자세히 알려주세요.",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "광파오븐은 오븐, 전자레인지, 에어프라이어, 구이(그릴), 에어수비드, 스팀 등 다양한 모드로 사용할 수 있어요. 오븐 모드는 고온에서 균일한 열을 전달해 베이커리나 로스트 요리를 만들기에 적합해요. 전자레인지 모드는 음식을 빠르게 데우거나 조리할 때 사용할 수 있죠. 에어프라이어 모드는 기름 없이 바삭한 요리가 가능하고, 구이(그릴) 모드는 강한 상단 열을 이용해 음식 표면을 빠르게 익혀 마치 숯불에서 구운 듯한 풍미를 더해줍니다. 에어수비드 모드는 부드러운 식감과 촉촉함을 살려야 하는 요리에 적합해요. 광파오븐의 다양한 기능으로 누구나 쉽게 다채로운 요리를 준비할 수 있습니다. 단, 제품별로 지원하는 기능이 다를 수 있어 구매 전 꼭 각 제품의 상세페이지를 참고해 주세요."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "광파오븐 사이즈가 수납장에 딱 맞던데, 설치 시 별도의 여유 공간이 필요한가요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "광파오븐은 설치 시 충분한 여유 공간을 확보해야 합니다. 조리 과정에서 열과 증기를 배출하기 때문에 제품 상단에 최소 20cm, 후면과 측면에 최소 10cm 정도의 여유 공간을 두어야 해요. 통풍이 잘되지 않으면 과열로 인해 조리 성능이 저하될 수 있으며, 에너지 효율도 떨어질 수 있습니다. 만약 수납 공간이 제한적이라면, 구매 및 설치 전 제품 상세페이지를 통해 상세 치수를 꼭 확인해 주세요."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "기본으로 제공되는 구성품이 궁금해요. 사용설명서나 요리 책자는 원래 포함되어 있지 않나요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "광파오븐의 기본 구성품은 법랑 접시, 석쇠, 구이용 팬 등으로 구성되어 있으며, 요리 책자는 환경 정책에 따라 종이 형태 대신 PDF 파일로 제공됩니다. ■ 기본 구성품 안내 • 기본 제공 품목: 법랑 접시, 석쇠, 구이용 팬 등이 포함됩니다. * 모델에 따라 제공되는 구성품이 다를 수 있으므로, 구매하시려는 제품의 상세 페이지를 확인해 주세요. ■ 요리 책자(쿡북) 제공 방식 요리 책자는 2022년 6월부터 정부의 환경보전 정책에 따라 종이 형태로 제공되지 않습니다. • 이용 방법: LG전자 홈페이지에서 PDF 형식으로 다운로드하여 확인하거나 직접 출력해 사용할 수 있습니다. - 해당 모델의 제품 페이지 하단에 있는 '쿡북' 메뉴에서 다운로드 가능합니다."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "사용 가능한 용기가 궁금해요. 모드별로 다른 용기를 사용해야 하나요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "사용 모드에 따라 적합한 용기를 선택해야 해요. 전자레인지 모드에서는 금속 재질의 용기를 사용할 수 없습니다. 전자파가 금속에 반사되거나 흡수될 수 있기 때문에 안전하지 않으며, 유리, 세라믹, 또는 전자레인지용 플라스틱 용기를 사용해야 해요. 오븐 모드와 에어프라이어 모드에서는 고온을 견딜 수 있는 금속 트레이, 내열 유리, 또는 세라믹 용기를 사용하는 것이 좋습니다. 잘못된 용기를 사용할 경우 음식이 고르게 조리되지 않거나, 용기가 손상될 가능성이 있으니 사용설명서를 참고하여 모드별 권장 용기 및 구성품을 확인하는 것이 중요합니다."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "LG ThinQ 앱에 제품을 연동할 수 있나요? 가능하다면 어떤 기능을 사용할 수 있나요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "LG 디오스 광파오븐은 LG ThinQ 앱에 연동이 가능한 제품입니다. ThinQ 앱에서 원하는 요리의 레시피를 검색하고 식재료를 확인 후 오븐에 전송하면 요리에 맞게 조리 기능, 온도, 시간이 자동으로 설정돼요. 간편식에 있는 제품 바코드를 스캔하면 간편식에 최적화된 조리 모드와 시간을 자동으로 설정해 주는 기능도 있죠. 또한, 오븐 관리 모드를 통해 멀티클린 기능을 활용하여 오븐을 깨끗하게 관리할 수 있습니다. 더 자세한 내용이 궁금하시다면, 아래 버튼을 눌러 확인해 보세요. ThinQ 바로가기"
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "에어프라이어 예열, 온도, 시간 등 수동 설정이 가능한가요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "LG 디오스 광파오븐은 제품에 따라 에어프라이어의 자동/수동 여부가 달라요. 구형 모델의 경우, 에어프라이어 기능은 자동 요리 메뉴를 통해 다양한 요리를 간편하게 할 수 있도록 설계되어 있어요. 최신 모델은 수동 설정이 가능하도록 되어있으니 구매 전 제품의 지원 기능을 확인한 뒤 필요에 맞는 모델을 선택하시는 것을 추천해 드려요."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "광파오븐 청소 방법이 궁금해요.",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "광파오븐을 청소하기 전에는 반드시 전원 플러그를 뽑아 주세요. 조리실 전면과 내부는 부드러운 행주나 스펀지에 중성세제를 묻혀 결 방향으로 부드럽게 닦아주신 후, 마른행주로 한 번 더 깨끗이 닦아 마무리해 주세요. 오작동의 원인이 될 수 있어 다용도 세제는 사용하지 않는 것이 좋습니다. 또한, 스팀 분출구 주변에 하얀 침전물이 생긴 경우에는 물에 용해되어 있는 칼슘, 마그네슘, 미네럴 등 인체에 무해한 성분이니 안심하시고 스펀지에 양조식초를 묻혀 닦아주시면 효과적으로 제거할 수 있습니다. 본체 외부 청소를 할 때는 벤젠이나 신나 등을 사용하지 마시고, 전면 유리는 반드시 유리 전용 세정제를 사용해 닦아주세요. 자세한 청소 방법이 궁금하시다면 아래 버튼을 클릭해 보세요. 광파오븐 청소 방법 더 알아보기"
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "광파오븐, 일시불 구매와 가전 구독 중 어떤 게 좋을까요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "제품 비용을 한 번에 지불하고 소유하고 싶으시다면 일시불 구매를 추천드립니다. 하지만, 비용에 대한 부담을 줄이고 매달 비교적 소액의 구독료로 전문가의 케어 서비스를 통해 음식을 만드는 오븐을 깨끗하게 정기적으로 이용하고 싶으시다면 가전 구독을 추천드립니다. 자신의 생활 패턴과 재정 상태를 잘 고려해서 결정해 보세요. 구독에 대한 세부적인 내용이 궁금하시다면 아래 버튼을 클릭해 보세요. 가전 구독 더 알아보기"
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "필요한 소모품을 추가로 구매하고 싶어요.",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "전용 팬, 스팀 커버, 석쇠 등 광파오븐에 필요한 소모품을 추가로 구매하고 싶으신가요? 아래 버튼을 클릭하여 다양한 광파오븐 소모품을 만나보세요. 케어용품/소모품 바로가기"
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "제품에 문제가 있는 것 같아요. 서비스센터 방문 전 시도해 볼 수 있는 방법이 궁금해요.",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "광파오븐 사용 중 제품 결함, 오류 등 문제가 발생하셨나요? 서비스센터 방문 전 스스로 해결할 수 있는 방법을 알려드릴게요. 스스로 해결이 어려운 경우 아래 링크를 통해 상담 요청을 하시면 담당자가 확인 후 좀 더 자세한 안내를 드리고 있습니다. 스스로 해결 바로가기 상담 예약/문의 바로가기"
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "배송 희망일 지정이 가능한가요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "주문/결제 화면에서 원하시는 배송 희망일을 지정하실 수 있습니다. 단, 배송 희망일은 배송 시 참고 사항이며, 실제 배송되는 날짜는 변경될 수 있습니다. 배송 시간 지정을 원하신다면, 배송 전날 또는 당일 오전 설치 엔지니어가 해피콜을 드리고 있는데 이때 원하시는 시간을 말씀해 주시면 됩니다."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "주문 후 배송지 및 연락처 변경 가능한가요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "제품 주문 이후에는 상세주소만 변경이 가능합니다. (도로명/지번주소지 변경 불가) 상세주소 변경은 가상 계좌에 입금이 되기 전 상태인 ‘주문 접수’와 ‘배송 준비 중’일 때 진행하실 수 있습니다. 단, 소모품은 ‘주문 접수’ 상태에서만 가능합니다. 그 외에는 제품 배송이 시작되지 않았다면 기존 주문을 취소하고 다시 주문해 주시기 바랍니다. 궁금한 점이 있으신 경우 고객센터(1544-7777)로 문의해 주세요."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "반품/환불/취소 처리는 어떻게 해야 하나요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "고객 인수 완료 후 단순변심/감성불량에 의한 반품은 불가합니다. *고객 인수 완료란 : 제품을 설치/시운전하고 외관이 이상 없음을 고객과 상호 확인하여 고객으로부터 인수 완료 서명을 받은 이후의 상태를 말함. - 택배 등 고객 인수 완료 전 제품의 경우에는 제품을 받은 날로부터 7일 이내에는 반품 처리가 가능합니다. - 다음 경우에는 반품/교환이 불가합니다. · 고객에게 책임이 있는 사유로 재화 등이 멸실되거나 훼손된 경우. 다만, 재화 등의 내용을 확인하기 위하여 포장 등을 훼손한 경우는 제외합니다. · 고객의 사용 또는 일부 소비로 재화 등의 가치가 현저히 감소한 경우 · 시간이 지나 다시 판매하기 곤란할 정도로 재화 등의 가치가 현저히 감소한 경우 · 본품의 전원을 연결하여 사용한 경우 - 반품/교환 시 고객의 귀책 사유로 수거가 지연될 경우에는 반품이 제한될 수 있습니다. - 제조사 사정(신모델 출시 등) 및 부품 가격 변동 등에 의해 가격이 변동될 수 있으며, 이로 인한 반품 및 가격 보상은 불가합니다. - 본품을 반품할 경우 사은품도 반품 처리되며, 사은품을 사용한 경우 해당 비용 고객 부담 후 본품만 반품 처리 가능합니다. - 환불 처리는 반품 확정 이후 가능하며, 처리 완료 시까지 통상적으로 영업일 기준 약 7일 정도가 소요되오니 이용에 참고 부탁드립니다. - 반품/교환 관련 자세한 사항은 고객센터(1544-7777)로 연락 바랍니다."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "제품의 A/S 보증기간은 어떻게 되나요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "제품별 보증 기간은 LGE.COM 홈페이지 또는 앱의 '고객지원 > 서비스 안내 > 요금/보증 안내'에서 확인하실 수 있습니다."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "배송 및 설치비는 무료인가요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "대부분의 상품에 대하여 무료 배송 및 기본 설치를 지원해 드리고 있습니다. 다만, 일부 도서 산간 지역 및 제품 특성(에어컨 및 대형 인치 TV 설치 등), 고객님의 설치 환경에 따라 추가 비용이 발생할 수 있으며 이는 고객 부담이니 유의하세요."
+                              }
+                            },
+                            {
+                              "@type": "Question",
+                              "name": "설치 상품의 경우 사전 확인 사항이 있나요?",
+                              "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "설치가 필요한 제품은 반드시 설치 환경을 확인해 주세요."
+                              }
+                            }
+                          ]
+                        }
+                            </script>
     <!-- public assets -->
     <script src="/kr/story/js/swiper-bundle-v11.min.js"></script>
     <link rel="stylesheet" href="/kr/story/css/swiper-bundle-v11.min.css">
-    <link rel="stylesheet" href="/kr/story/faq/css/faq-common.css">
-    <!-- public assets // -->
-
-    <!-- content wrap -->
+    <link rel="stylesheet" href="/kr/story/faq/css/faq-common.css"> <!-- public assets // --> <!-- content wrap -->
     <div class="machine-faq">
         <section class="machine-faq__haed-content center">
-            <h1>
-                고객 Q&A 한눈에 보기
-                <br>
-                - 광파오븐 편 -
-            </h1>
-            <p>
-                <span>LG 디오스 광파오븐에 대한 모든 궁금증,</span> <span>여기에서 해결해 보세요</span>
-            </p>
-            <div class="img-content">
-                <img src="/kr/story/faq/images/ovens-faq/faq-keyvisual-pc.png" class="pc-only" alt="광파오븐과 직화오븐의 차이점은 무엇일까? 모드별로 다른 용기를 사용해야 할까? 청소는 어떻게 해야 할까? 광파오븐 선택부터 사용법까지, 가장 궁금해하는 질문을 모아 답해드려요. 주방 선반 위에 놓인 LG 광파오븐의 모습.">
-                <img src="/kr/story/faq/images/ovens-faq/faq-keyvisual-mo.png" class="mo-only" alt="광파오븐과 직화오븐의 차이점은 무엇일까? 모드별로 다른 용기를 사용해야 할까? 청소는 어떻게 해야 할까? 광파오븐 선택부터 사용법까지, 가장 궁금해하는 질문을 모아 답해드려요. 주방 선반 위에 놓인 LG 광파오븐의 모습.">
+            <h1> 고객 Q&A 한눈에 보기 <br> - 광파오븐 편 - </h1>
+            <p> <span>LG 디오스 광파오븐에 대한 모든 궁금증,</span> <span>여기에서 해결해 보세요</span> </p>
+            <div class="img-content"> <img src="/kr/story/faq/images/ovens-faq/faq-keyvisual-pc.png" class="pc-only"
+                    alt="광파오븐과 직화오븐의 차이점은 무엇일까? 모드별로 다른 용기를 사용해야 할까? 청소는 어떻게 해야 할까? 광파오븐 선택부터 사용법까지, 가장 궁금해하는 질문을 모아 답해드려요. 주방 선반 위에 놓인 LG 광파오븐의 모습.">
+                <img src="/kr/story/faq/images/ovens-faq/faq-keyvisual-mo.png" class="mo-only"
+                    alt="광파오븐과 직화오븐의 차이점은 무엇일까? 모드별로 다른 용기를 사용해야 할까? 청소는 어떻게 해야 할까? 광파오븐 선택부터 사용법까지, 가장 궁금해하는 질문을 모아 답해드려요. 주방 선반 위에 놓인 LG 광파오븐의 모습.">
             </div>
-        </section>
-        <section class="machine-faq__detail-content">
-            <div class="machine-faq__tap center" role="tablist">
-                <!--접근성: role 추가-->
-                <button type="button" data-content="product" id="product-tab" role="tab" aria-selected="true" aria-controls="product-cont">광파오븐 제품 질문</button>
-                <!--접근성: id, role, aria-controls, aria-selected 추가-->
-                <button type="button" data-content="common" id="common-tab" role="tab" aria-selected="false" aria-controls="common-cont">주문 및 배송 알아보기</button>
-                <!--접근성: id, role, aria-controls, aria-selected 추가-->
+            </section>
+            <style>
+                .lge-geo-summary-m,
+                .lge-geo-summary-m * {
+                    box-sizing: border-box
+                }
+            
+                .lge-geo-summary-m {
+                    width: 100%;
+                    padding: 40px 20px 60px;
+                    background: #fff;
+                    color: #000;
+                    font-family: Pretendard, sans-serif;
+                    word-break: keep-all
+                }
+            
+                .lge-geo-summary-m__panel {
+                    display: flex;
+                    width: 100%;
+                    max-width: 1380px;
+                    margin: 0 auto;
+                    padding: 60px;
+                    flex-direction: column;
+                    gap: 32px;
+                    border-radius: 24px;
+                    background: #f5f5f5
+                }
+            
+                .lge-geo-summary-m__title {
+                    margin: 0;
+                    color: #000 !important;
+                    font-size: 24px;
+                    font-weight: 700;
+                    line-height: 1.5;
+                    word-break: keep-all
+                }
+            
+                .lge-geo-summary-m__copy {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 16px
+                }
+            
+                .lge-geo-summary-m__copy p {
+                    margin: 0;
+                    color: #000 !important;
+                    font-size: 22px;
+                    font-weight: 400;
+                    line-height: 1.5;
+                    word-break: keep-all
+                }
+            
+                @media(max-width:768px) {
+                    .lge-geo-summary-m {
+                        padding: 24px 20px 12px
+                    }
+            
+                    .lge-geo-summary-m__panel {
+                        padding: 20px;
+                        gap: 24px;
+                        border-radius: 18px
+                    }
+            
+                    .lge-geo-summary-m__title {
+                        font-size: 18px;
+                        font-weight: 600;
+                        line-height: 1.4
+                    }
+            
+                    .lge-geo-summary-m__copy {
+                        gap: 8px
+                    }
+            
+                    .lge-geo-summary-m__copy p {
+                        font-size: 16px;
+                        line-height: 1.4
+                    }
+                }
+            </style>
+            <section class="lge-geo-summary-m" aria-label="페이지 핵심 요약">
+                <div class="lge-geo-summary-m__panel">
+                    <p class="lge-geo-summary-m__title">이 페이지는 LG 디오스 광파오븐의 특징과 사용 방법, 구매 및 설치 관련 유의사항에 대해 안내합니다.</p>
+                    <div class="lge-geo-summary-m__copy">
+                        <p>광파오븐의 조리 모드별 특징과 적합한 용기 선택법, 설치 시 권장 여유 공간 및 청소 관리법 등 효율적인 제품 활용 방안을 다룹니다.</p>
+                        <p>또한 LG ThinQ 앱 연동 기능, 구매 및 구독 방식의 차이, 배송 및 반품 규정 등 이용 전반에 필요한 정보를 제공합니다.</p>
+                        <p> 오븐 모드, 전자레인지 모드, 에어프라이어 모드, 구이(그릴) 모드, 에어수비드 모드 등 다양한 기능을 확인하여 <br class="pc-only">주방 환경과 요리 습관에
+                            맞는 최적의 활용 방법을 찾아보세요.</p>
+                    </div>
             </div>
+            </section>
+            <section class="machine-faq__detail-content">
+                <div class="machine-faq__tap center" role="tablist"> <!--접근성: role 추가--> <button type="button" data-content="product"
+                        id="product-tab" role="tab" aria-selected="true" aria-controls="product-cont">광파오븐 제품
+                        질문</button>
+                    <!--접근성: id, role, aria-controls, aria-selected 추가--> <button type="button" data-content="common" id="common-tab"
+                        role="tab" aria-selected="false" aria-controls="common-cont">주문 및 배송 알아보기</button>
+                    <!--접근성: id, role, aria-controls, aria-selected 추가-->
+                </div>
             <div class="machine-faq__tap-content">
-                <div class="machine-faq__inner-content machine-faq__inner-content--product" id="product-cont" role="tabpanel" aria-labelledby="product-tab">
-                    <!--접근성: id, role, aria-labelledby 추가-->
+                <div class="machine-faq__inner-content machine-faq__inner-content--product" id="product-cont" role="tabpanel"
+                    aria-labelledby="product-tab"> <!--접근성: id, role, aria-labelledby 추가-->
                     <div class="center">
-                        <h2>
-                            광파오븐 제품 질문 
-                        </h2>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 광파오븐과 일반 직화오븐의 차이점은 무엇인가요? 광파오븐의 장점도 궁금해요.</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    <span style="font-weight: 700">광파오븐은 광파(라이트 웨이브)와 전자레인지 기능을 결합한 제품</span> 으로, 빛과 전자파, 열을 함께 사용해 음식을 빠르고 고르게 조리합니다.
-                                    <br>
-                                    일반 직화오븐은 열선이나 불꽃 같은 직화 열원을 이용해 음식을 조리하며, 주로 베이킹, 구이, 로스트 요리 등에 적합한 전통적인 방식의 오븐입니다.
-                                    <br>
-                                    <br>
-                                    LG 디오스 광파오븐은 하나의 기기로 에어프라이어, 전자레인지, 오븐, 스팀 조리 등 다양한 기능을 제공해
-                                    <br>
-                                    주방 공간을 효율적으로 활용할 수 있다는 점이 가장 큰 장점이며, 전자파와 광파를 결합한 조리 방식 덕분에
-                                    <br>
-                                    일반 직화오븐보다 조리 시간이 빠르며, 데우기나 해동 같은 간단한 작업에서도 효율적입니다.
+                        <h2> 광파오븐 제품 질문 </h2>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 광파오븐과 일반 직화오븐의 차이점은 무엇인가요? 광파오븐의 장점도 궁금해요.</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> <span style="font-weight: 700">광파오븐은 광파(라이트 웨이브)와 전자레인지 기능을 결합한 제품</span> 으로, 빛과
+                                    전자파, 열을 함께 사용해 음식을 빠르고 고르게 조리합니다. <br> 일반 직화오븐은 열선이나 불꽃 같은 직화 열원을 이용해 음식을 조리하며, 주로
+                                    베이킹, 구이, 로스트 요리 등에 적합한 전통적인 방식의 오븐입니다. <br> <br> LG 디오스 광파오븐은 하나의 기기로 에어프라이어, 전자레인지,
+                                    오븐, 스팀 조리 등 다양한 기능을 제공해 <br> 주방 공간을 효율적으로 활용할 수 있다는 점이 가장 큰 장점이며, 전자파와 광파를 결합한 조리 방식
+                                    덕분에 <br> 일반 직화오븐보다 조리 시간이 빠르며, 데우기나 해동 같은 간단한 작업에서도 효율적입니다. </p>
+                            </div>
+                        </div>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 다양한 모드가 있다고 하던데, 자세히 알려주세요.</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> <span class="block">광파오븐은 오븐, 전자레인지, 에어프라이어, 구이(그릴), 에어수비드, 스팀 등 다양한 모드로 사용할 수
+                                        있어요.</span> <br> 오븐 모드는 고온에서 균일한 열을 전달해 베이커리나 로스트 요리를 만들기에 적합해요. <br> 전자레인지 모드는
+                                    음식을 빠르게 데우거나 조리할 때 사용할 수 있죠. <br> 에어프라이어 모드는 기름 없이 바삭한 요리가 가능하고, 구이(그릴) 모드는 강한 상단 열을
+                                    이용해 음식 표면을 빠르게 익혀 마치 숯불에서 구운 듯한 풍미를 더해줍니다. <br> 에어수비드 모드는 부드러운 식감과 촉촉함을 살려야 하는 요리에
+                                    적합해요. <br> <br> 광파오븐의 다양한 기능으로 누구나 쉽게 다채로운 요리를 준비할 수 있습니다. <br> 단, 제품별로 지원하는 기능이 다를
+                                    수 있어 구매 전 꼭 각 제품의 상세페이지를 참고해 주세요. </p>
+                            </div>
+                        </div>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 광파오븐 사이즈가 수납장에 딱 맞던데, 설치 시 별도의 여유 공간이 필요한가요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> <span class="block">광파오븐은 설치 시 충분한 여유 공간을 확보해야 합니다.</span> 조리 과정에서 열과 증기를 배출하기 때문에
+                                    제품 <span style="font-weight: 700">상단에 최소 20cm, 후면과 측면에 최소 10cm 정도의 여유 공간을 두어야
+                                        해요.</span> <br> 통풍이 잘되지 않으면 과열로 인해 조리 성능이 저하될 수 있으며, 에너지 효율도 떨어질 수 있습니다. <br> 만약
+                                    수납 공간이 제한적이라면, 구매 및 설치 전 제품 상세페이지를 통해 상세 치수를 꼭 확인해 주세요. </p>
+                            </div>
+                        </div>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 기본으로 제공되는 구성품이 궁금해요. 사용설명서나 요리 책자는 원래 포함되어 있지 않나요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p>광파오븐의 기본 구성품은 법랑 접시, 석쇠, 구이용 팬 등으로 구성되어 있으며, 요리 책자는 환경 정책에 따라 종이 형태 대신 PDF 파일로 제공됩니다.</p>
+                                <br>
+                                <p class="machine-faq__note-heading"><strong>■ 기본 구성품 안내</strong></p>
+                                <ul class="machine-faq__note-list">
+                                    <li><span class="machine-faq__note-marker">•</span>
+                                        <p>기본 제공 품목: 법랑 접시, 석쇠, 구이용 팬 등이<br class="mo-only"> 포함됩니다.</p>
+                                    </li>
+                                    <li><span class="machine-faq__note-marker">*</span>
+                                        <p>모델에 따라 제공되는 구성품이 다를 수 있으므로,<br class="mo-only"> 구매하시려는 제품의 상세 페이지를 확인해 주세요.</p>
+                                    </li>
+                                </ul>
+                                <br>
+                                <p class="machine-faq__note-heading"><strong>■ 요리 책자(쿡북) 제공 방식</strong></p>
+                                <p>요리 책자는 2022년 6월부터 정부의 환경보전 정책에 따라 종이 형태로 제공되지 않습니다.</p>
+                                <ul class="machine-faq__note-list">
+                                    <li><span class="machine-faq__note-marker">•</span>
+                                        <p>이용 방법: LG전자 홈페이지에서 PDF 형식으로<br class="mo-only"> 다운로드하여 확인하거나 직접 출력해 <br class="mo-only">사용할 수 있습니다.</p>
+                                    </li>
+                                    <li><span class="machine-faq__note-marker">-</span>
+                                        <p>해당 모델의 제품 페이지 하단에 있는 '쿡북' 메뉴에서 다운로드 가능합니다.</p>
+                                    </li>
+                                </ul>
+                                </div>
+                                </div>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 사용 가능한 용기가 궁금해요. 모드별로 다른 용기를 사용해야 하나요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> <span class="block">사용 모드에 따라 적합한 용기를 선택해야 해요.</span> 전자레인지 모드에서는 금속 재질의 용기를 사용할 수
+                                    없습니다. 전자파가 금속에 반사되거나 흡수될 수 있기 때문에 안전하지 않으며, <br> 유리, 세라믹, 또는 전자레인지용 플라스틱 용기를 사용해야
+                                    해요. <br> 오븐 모드와 에어프라이어 모드에서는 고온을 견딜 수 있는 금속 트레이, 내열 유리, 또는 세라믹 용기를 사용하는 것이 좋습니다.
+                                    <br> 잘못된 용기를 사용할 경우 음식이 고르게 조리되지 않거나, 용기가 손상될 가능성이 있으니 <br> 사용설명서를 참고하여 모드별 권장 용기 및
+                                    구성품을 확인하는 것이 중요합니다.
                                 </p>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 다양한 모드가 있다고 하던데, 자세히 알려주세요.</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    <span class="block">광파오븐은 오븐, 전자레인지, 에어프라이어, 구이(그릴), 에어수비드, 스팀 등 다양한 모드로 사용할 수 있어요.</span>
-                                    <br>
-                                    오븐 모드는 고온에서 균일한 열을 전달해 베이커리나 로스트 요리를 만들기에 적합해요.
-                                    <br>
-                                    전자레인지 모드는 음식을 빠르게 데우거나 조리할 때 사용할 수 있죠.
-                                    <br>
-                                    에어프라이어 모드는 기름 없이 바삭한 요리가 가능하고, 구이(그릴) 모드는 강한 상단 열을 이용해 음식 표면을 빠르게 익혀 마치 숯불에서 구운 듯한 풍미를 더해줍니다.
-                                    <br>
-                                    에어수비드 모드는 부드러운 식감과 촉촉함을 살려야 하는 요리에 적합해요.
-                                    <br>
-                                    <br>
-                                    광파오븐의 다양한 기능으로 누구나 쉽게 다채로운 요리를 준비할 수 있습니다.
-                                    <br>
-                                    단, 제품별로 지원하는 기능이 다를 수 있어 구매 전 꼭 각 제품의 상세페이지를 참고해 주세요.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 광파오븐 사이즈가 수납장에 딱 맞던데, 설치 시 별도의 여유 공간이 필요한가요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    <span class="block">광파오븐은 설치 시 충분한 여유 공간을 확보해야 합니다.</span> 조리 과정에서 열과 증기를 배출하기 때문에 제품 <span style="font-weight: 700">상단에 최소 20cm, 후면과 측면에 최소 10cm 정도의 여유 공간을 두어야 해요.</span>
-                                    <br>
-                                    통풍이 잘되지 않으면 과열로 인해 조리 성능이 저하될 수 있으며, 에너지 효율도 떨어질 수 있습니다.
-                                    <br>
-                                    만약 수납 공간이 제한적이라면, 구매 및 설치 전 제품 상세페이지를 통해 상세 치수를 꼭 확인해 주세요.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 기본으로 제공되는 구성품이 궁금해요. 사용설명서나 요리 책자는 원래 포함되어 있지 않나요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    광파오븐의 기본 구성품에는 <span style="font-weight: 700">법랑 접시, 석쇠, 구이용 팬 등이 있습니다.</span>
-                                    <br>
-                                    모델에 따라 제공되는 구성품이 다를 수 있으므로, 구매를 원하시는 제품의 상세페이지를 확인해 보세요.
-                                    <br>
-                                    요리 책자는 2022년 6월부터 정부의 환경보전 정책에 따라 현재는 별도의 종이 형태로 제공되지 않고 있습니다.
-                                    <br>
-                                    대신, LG전자 홈페이지에서 PDF 형식으로 다운로드할 수 있어 필요할 때 간편하게 확인하거나 직접 출력해 사용할 수 있습니다.
-                                </p>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. LG ThinQ 앱에 제품을 연동할 수 있나요? 가능하다면 어떤 기능을 사용할 수 있나요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> <span class="block">LG 디오스 광파오븐은 LG ThinQ 앱에 연동이 가능한 제품입니다.</span> ThinQ 앱에서 원하는 요리의
+                                    레시피를 검색하고 식재료를 확인 후 오븐에 전송하면 요리에 맞게 조리 기능, 온도, 시간이 자동으로 설정돼요. <br> 간편식에 있는 제품 바코드를
+                                    스캔하면 간편식에 최적화된 조리 모드와 시간을 자동으로 설정해 주는 기능도 있죠. <br> 또한, 오븐 관리 모드를 통해 멀티클린 기능을 활용하여
+                                    오븐을 깨끗하게 관리할 수 있습니다. </p>
                                 <div class="machine-faq__more-content">
-                                    <p>별도의 요리 책자가 필요하신 경우, 아래 버튼을 클릭해 보세요.</p>
-                                    <a href="https://www.lge.co.kr/brand/asset/flash/diosfamily/data/cookbook.pdf">광파오븐 쿡북 바로가기</a>
+                                    <p>더 자세한 내용이 궁금하시다면, 아래 버튼을 눌러 확인해 보세요.</p> <a href="https://www.lge.co.kr/lg-thinq/devices">ThinQ 바로가기</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 사용 가능한 용기가 궁금해요. 모드별로 다른 용기를 사용해야 하나요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    <span class="block">사용 모드에 따라 적합한 용기를 선택해야 해요.</span> 전자레인지 모드에서는 금속 재질의 용기를 사용할 수 없습니다. 전자파가 금속에 반사되거나 흡수될 수 있기 때문에 안전하지 않으며,
-                                    <br>
-                                    유리, 세라믹, 또는 전자레인지용 플라스틱 용기를 사용해야 해요.
-                                    <br>
-                                    오븐 모드와 에어프라이어 모드에서는 고온을 견딜 수 있는 금속 트레이, 내열 유리, 또는 세라믹 용기를 사용하는 것이 좋습니다.
-                                    <br>
-                                    잘못된 용기를 사용할 경우 음식이 고르게 조리되지 않거나, 용기가 손상될 가능성이 있으니
-                                    <br>
-                                    사용설명서를 참고하여 모드별 권장 용기 및 구성품을 확인하는 것이 중요합니다.
-                                </p>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 에어프라이어 예열, 온도, 시간 등 수동 설정이 가능한가요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> <span class="block">LG 디오스 광파오븐은 제품에 따라 에어프라이어의 자동/수동 여부가 달라요.</span> 구형 모델의 경우,
+                                    에어프라이어 기능은 자동 요리 메뉴를 통해 다양한 요리를 간편하게 할 수 있도록 설계되어 있어요. <br> 최신 모델은 수동 설정이 가능하도록
+                                    되어있으니 구매 전 제품의 지원 기능을 확인한 뒤 필요에 맞는 모델을 선택하시는 것을 추천해 드려요. </p>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. LG ThinQ 앱에 제품을 연동할 수 있나요? 가능하다면 어떤 기능을 사용할 수 있나요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    <span class="block">LG 디오스 광파오븐은 LG ThinQ 앱에 연동이 가능한 제품입니다.</span> ThinQ 앱에서 원하는 요리의 레시피를 검색하고 식재료를 확인 후 오븐에 전송하면 요리에 맞게 조리 기능, 온도, 시간이 자동으로 설정돼요.
-                                    <br>
-                                    간편식에 있는 제품 바코드를 스캔하면 간편식에 최적화된 조리 모드와 시간을 자동으로 설정해 주는 기능도 있죠.
-                                    <br>
-                                    또한, 오븐 관리 모드를 통해 멀티클린 기능을 활용하여 오븐을 깨끗하게 관리할 수 있습니다.
-                                </p>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 광파오븐 청소 방법이 궁금해요.</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> <span class="block">광파오븐을 청소하기 전에는 반드시 전원 플러그를 뽑아 주세요.</span> 조리실 전면과 내부는 부드러운 행주나
+                                    스펀지에 중성세제를 묻혀 결 방향으로 부드럽게 닦아주신 후, <br> 마른행주로 한 번 더 깨끗이 닦아 마무리해 주세요. <br> 오작동의 원인이 될
+                                    수 있어 다용도 세제는 사용하지 않는 것이 좋습니다. <br> 또한, 스팀 분출구 주변에 하얀 침전물이 생긴 경우에는 물에 용해되어 있는 칼슘,
+                                    마그네슘, 미네럴 등 인체에 무해한 성분이니 <br> 안심하시고 스펀지에 양조식초를 묻혀 닦아주시면 효과적으로 제거할 수 있습니다. <br> 본체 외부
+                                    청소를 할 때는 벤젠이나 신나 등을 사용하지 마시고, 전면 유리는 반드시 유리 전용 세정제를 사용해 닦아주세요. </p>
                                 <div class="machine-faq__more-content">
-                                    <p>더 자세한 내용이 궁금하시다면, 아래 버튼을 눌러 확인해 보세요.</p>
-                                    <a href="https://www.lge.co.kr/lg-thinq/devices">ThinQ 바로가기</a>
+                                    <p>자세한 청소 방법이 궁금하시다면 아래 버튼을 클릭해 보세요.</p> <a href="https://www.lge.co.kr/support/solutions-20154079048567">광파오븐 청소 방법 더
+                                        알아보기</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 에어프라이어 예열, 온도, 시간 등 수동 설정이 가능한가요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    <span class="block">LG 디오스 광파오븐은 제품에 따라 에어프라이어의 자동/수동 여부가 달라요.</span> 구형 모델의 경우, 에어프라이어 기능은 자동 요리 메뉴를 통해 다양한 요리를 간편하게 할 수 있도록 설계되어 있어요.
-                                    <br>
-                                    최신 모델은 수동 설정이 가능하도록 되어있으니 구매 전 제품의 지원 기능을 확인한 뒤 필요에 맞는 모델을 선택하시는 것을 추천해 드려요.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 광파오븐 청소 방법이 궁금해요.</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    <span class="block">광파오븐을 청소하기 전에는 반드시 전원 플러그를 뽑아 주세요.</span> 조리실 전면과 내부는 부드러운 행주나 스펀지에 중성세제를 묻혀 결 방향으로 부드럽게 닦아주신 후,
-                                    <br>
-                                    마른행주로 한 번 더 깨끗이 닦아 마무리해 주세요.
-                                    <br>
-                                    오작동의 원인이 될 수 있어 다용도 세제는 사용하지 않는 것이 좋습니다.
-                                    <br>
-                                    또한, 스팀 분출구 주변에 하얀 침전물이 생긴 경우에는 물에 용해되어 있는 칼슘, 마그네슘, 미네럴 등 인체에 무해한 성분이니
-                                    <br>
-                                    안심하시고 스펀지에 양조식초를 묻혀 닦아주시면 효과적으로 제거할 수 있습니다.
-                                    <br>
-                                    본체 외부 청소를 할 때는 벤젠이나 신나 등을 사용하지 마시고, 전면 유리는 반드시 유리 전용 세정제를 사용해 닦아주세요.
-                                </p>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 광파오븐, 일시불 구매와 가전 구독 중 어떤 게 좋을까요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> 제품 비용을 한 번에 지불하고 소유하고 싶으시다면 일시불 구매를 추천드립니다. <br> 하지만, 비용에 대한 부담을 줄이고 매달 비교적 소액의 구독료로
+                                    전문가의 케어 서비스를 통해 음식을 만드는 오븐을 깨끗하게 정기적으로 이용하고 싶으시다면 가전 구독을 추천드립니다. <br> 자신의 생활 패턴과 재정
+                                    상태를 잘 고려해서 결정해 보세요. </p>
                                 <div class="machine-faq__more-content">
-                                    <p>자세한 청소 방법이 궁금하시다면 아래 버튼을 클릭해 보세요.</p>
-                                    <a href="https://www.lge.co.kr/support/solutions-20154079048567">광파오븐 청소 방법 더 알아보기</a>
+                                    <p>구독에 대한 세부적인 내용이 궁금하시다면 아래 버튼을 클릭해 보세요.</p> <a href="https://www.lge.co.kr/care-solutions/rentalService">가전 구독 더
+                                        알아보기</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 광파오븐, 일시불 구매와 가전 구독 중 어떤 게 좋을까요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    제품 비용을 한 번에 지불하고 소유하고 싶으시다면 일시불 구매를 추천드립니다.
-                                    <br>
-                                    하지만, 비용에 대한 부담을 줄이고 매달 비교적 소액의 구독료로 전문가의 케어 서비스를 통해 음식을 만드는 오븐을 깨끗하게 정기적으로 이용하고 싶으시다면 가전 구독을 추천드립니다.
-                                    <br>
-                                    자신의 생활 패턴과 재정 상태를 잘 고려해서 결정해 보세요.
-                                </p>
-                                <div class="machine-faq__more-content">
-                                    <p>구독에 대한 세부적인 내용이 궁금하시다면 아래 버튼을 클릭해 보세요.</p>
-                                    <a href="https://www.lge.co.kr/care-solutions/rentalService">가전 구독 더 알아보기</a>
-                                </div>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 필요한 소모품을 추가로 구매하고 싶어요.</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> 전용 팬, 스팀 커버, 석쇠 등 광파오븐에 필요한 소모품을 추가로 구매하고 싶으신가요? <br> 아래 버튼을 클릭하여 다양한 광파오븐 소모품을
+                                    만나보세요. </p>
+                                <div class="machine-faq__more-content"> <a
+                                        href="https://www.lge.co.kr/care-accessories/light-wave-oven-range">케어용품/소모품
+                                        바로가기</a> </div>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 필요한 소모품을 추가로 구매하고 싶어요.</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    전용 팬, 스팀 커버, 석쇠 등 광파오븐에 필요한 소모품을 추가로 구매하고 싶으신가요?
-                                    <br>
-                                    아래 버튼을 클릭하여 다양한 광파오븐 소모품을 만나보세요.
-                                </p>
-                                <div class="machine-faq__more-content">
-                                    <a href="https://www.lge.co.kr/care-accessories/light-wave-oven-range">케어용품/소모품 바로가기</a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 제품에 문제가 있는 것 같아요. 서비스센터 방문 전 시도해 볼 수 있는 방법이 궁금해요.</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    광파오븐 사용 중 제품 결함, 오류 등 문제가 발생하셨나요? 서비스센터 방문 전 스스로 해결할 수 있는 방법을 알려드릴게요.
-                                    <br>
-                                    스스로 해결이 어려운 경우 아래 링크를 통해 상담 요청을 하시면 담당자가 확인 후 좀 더 자세한 안내를 드리고 있습니다.
-                                </p>
-                                <div class="machine-faq__more-content">
-                                    <a href="https://www.lge.co.kr/support/solutions">스스로 해결 바로가기</a> <a href="https://www.lge.co.kr/support/request-call-reservation">상담 예약/문의 바로가기</a>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 제품에 문제가 있는 것 같아요. 서비스센터 방문 전 시도해 볼 수 있는 방법이 궁금해요.</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> 광파오븐 사용 중 제품 결함, 오류 등 문제가 발생하셨나요? 서비스센터 방문 전 스스로 해결할 수 있는 방법을 알려드릴게요. <br> 스스로 해결이
+                                    어려운 경우 아래 링크를 통해 상담 요청을 하시면 담당자가 확인 후 좀 더 자세한 안내를 드리고 있습니다. </p>
+                                <div class="machine-faq__more-content"> <a href="https://www.lge.co.kr/support/solutions">스스로 해결 바로가기</a> <a
+                                        href="https://www.lge.co.kr/support/request-call-reservation">상담 예약/문의 바로가기</a>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="machine-faq__inner-content machine-faq__inner-content--common" id="common-cont" role="tabpanel" aria-labelledby="common-tab">
-                    <!--접근성: id, role, aria-labelledby 추가-->
+                <div class="machine-faq__inner-content machine-faq__inner-content--common" id="common-cont" role="tabpanel"
+                    aria-labelledby="common-tab"> <!--접근성: id, role, aria-labelledby 추가-->
                     <div class="center">
-                        <h2>
-                            주문 및 배송 알아보기 
-                        </h2>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 배송 희망일 지정이 가능한가요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    주문/결제 화면에서 원하시는 배송 희망일을 지정하실 수 있습니다.
-                                    <br>
-                                    단, 배송 희망일은 배송 시 참고 사항이며, 실제 배송되는 날짜는 변경될 수 있습니다.
-                                    <br>
-                                    배송 시간 지정을 원하신다면, 배송 전날 또는 당일 오전 설치 엔지니어가 해피콜을 드리고 있는데 이때 원하시는 시간을 말씀해 주시면 됩니다.
-                                </p>
+                        <h2> 주문 및 배송 알아보기 </h2>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 배송 희망일 지정이 가능한가요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> 주문/결제 화면에서 원하시는 배송 희망일을 지정하실 수 있습니다. <br> 단, 배송 희망일은 배송 시 참고 사항이며, 실제 배송되는 날짜는 변경될 수
+                                    있습니다. <br> 배송 시간 지정을 원하신다면, 배송 전날 또는 당일 오전 설치 엔지니어가 해피콜을 드리고 있는데 이때 원하시는 시간을 말씀해 주시면
+                                    됩니다. </p>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 주문 후 배송지 및 연락처 변경 가능한가요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    제품 주문 이후에는 상세주소만 변경이 가능합니다. (도로명/지번주소지 변경 불가)
-                                    <br>
-                                    상세주소 변경은 가상 계좌에 입금이 되기 전 상태인 ‘주문 접수’와 ‘배송 준비 중’일 때 진행하실 수 있습니다. 단, 소모품은 ‘주문 접수’ 상태에서만 가능합니다.
-                                    <br>
-                                    그 외에는 제품 배송이 시작되지 않았다면 기존 주문을 취소하고 다시 주문해 주시기 바랍니다.
-                                    <br>
-                                    궁금한 점이 있으신 경우 고객센터(1544-7777)로 문의해 주세요.
-                                </p>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 주문 후 배송지 및 연락처 변경 가능한가요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> 제품 주문 이후에는 상세주소만 변경이 가능합니다. (도로명/지번주소지 변경 불가) <br> 상세주소 변경은 가상 계좌에 입금이 되기 전 상태인 ‘주문
+                                    접수’와 ‘배송 준비 중’일 때 진행하실 수 있습니다. 단, 소모품은 ‘주문 접수’ 상태에서만 가능합니다. <br> 그 외에는 제품 배송이 시작되지
+                                    않았다면 기존 주문을 취소하고 다시 주문해 주시기 바랍니다. <br> 궁금한 점이 있으신 경우 고객센터(1544-7777)로 문의해 주세요. </p>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 반품/환불/취소 처리는 어떻게 해야 하나요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    고객 인수 완료 후 단순변심/감성불량에 의한 반품은 불가합니다.
-                                    <br>
-                                    *고객 인수 완료란 : 제품을 설치/시운전하고 외관이 이상 없음을 고객과 상호 확인하여 고객으로부터 인수 완료 서명을 받은 이후의 상태를 말함.
-                                    <br>
-                                    <br>
-                                    - 택배 등 고객 인수 완료 전 제품의 경우에는 제품을 받은 날로부터 7일 이내에는 반품 처리가 가능합니다.
-                                    <br>
-                                    - 다음 경우에는 반품/교환이 불가합니다.
-                                    <br>
-                                    · 고객에게 책임이 있는 사유로 재화 등이 멸실되거나 훼손된 경우. 다만, 재화 등의 내용을 확인하기 위하여 포장 등을 훼손한 경우는 제외합니다.
-                                    <br>
-                                    · 고객의 사용 또는 일부 소비로 재화 등의 가치가 현저히 감소한 경우
-                                    <br>
-                                    · 시간이 지나 다시 판매하기 곤란할 정도로 재화 등의 가치가 현저히 감소한 경우
-                                    <br>
-                                    · 본품의 전원을 연결하여 사용한 경우
-                                    <br>
-                                    - 반품/교환 시 고객의 귀책 사유로 수거가 지연될 경우에는 반품이 제한될 수 있습니다.
-                                    <br>
-                                    - 제조사 사정(신모델 출시 등) 및 부품 가격 변동 등에 의해 가격이 변동될 수 있으며, 이로 인한 반품 및 가격 보상은 불가합니다.
-                                    <br>
-                                    - 본품을 반품할 경우 사은품도 반품 처리되며, 사은품을 사용한 경우 해당 비용 고객 부담 후 본품만 반품 처리 가능합니다.
-                                    <br>
-                                    - 환불 처리는 반품 확정 이후 가능하며, 처리 완료 시까지 통상적으로 영업일 기준 약 7일 정도가 소요되오니 이용에 참고 부탁드립니다.
-                                    <br>
-                                    - 반품/교환 관련 자세한 사항은 고객센터(1544-7777)로 연락 바랍니다.
-                                </p>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 반품/환불/취소 처리는 어떻게 해야 하나요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> 고객 인수 완료 후 단순변심/감성불량에 의한 반품은 불가합니다. <br> *고객 인수 완료란 : 제품을 설치/시운전하고 외관이 이상 없음을 고객과 상호
+                                    확인하여 고객으로부터 인수 완료 서명을 받은 이후의 상태를 말함. <br> <br> - 택배 등 고객 인수 완료 전 제품의 경우에는 제품을 받은
+                                    날로부터 7일 이내에는 반품 처리가 가능합니다. <br> - 다음 경우에는 반품/교환이 불가합니다. <br> · 고객에게 책임이 있는 사유로 재화 등이
+                                    멸실되거나 훼손된 경우. 다만, 재화 등의 내용을 확인하기 위하여 포장 등을 훼손한 경우는 제외합니다. <br> · 고객의 사용 또는 일부 소비로 재화
+                                    등의 가치가 현저히 감소한 경우 <br> · 시간이 지나 다시 판매하기 곤란할 정도로 재화 등의 가치가 현저히 감소한 경우 <br> · 본품의 전원을
+                                    연결하여 사용한 경우 <br> - 반품/교환 시 고객의 귀책 사유로 수거가 지연될 경우에는 반품이 제한될 수 있습니다. <br> - 제조사 사정(신모델
+                                    출시 등) 및 부품 가격 변동 등에 의해 가격이 변동될 수 있으며, 이로 인한 반품 및 가격 보상은 불가합니다. <br> - 본품을 반품할 경우
+                                    사은품도 반품 처리되며, 사은품을 사용한 경우 해당 비용 고객 부담 후 본품만 반품 처리 가능합니다. <br> - 환불 처리는 반품 확정 이후
+                                    가능하며, 처리 완료 시까지 통상적으로 영업일 기준 약 7일 정도가 소요되오니 이용에 참고 부탁드립니다. <br> - 반품/교환 관련 자세한 사항은
+                                    고객센터(1544-7777)로 연락 바랍니다. </p>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 제품의 A/S 보증기간은 어떻게 되나요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 제품의 A/S 보증기간은 어떻게 되나요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
                                 <p>제품별 보증 기간은 LGE.COM 홈페이지 또는 앱의 '고객지원 > 서비스 안내 > 요금/보증 안내'에서 확인하실 수 있습니다.</p>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 배송 및 설치비는 무료인가요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
-                                <p>
-                                    대부분의 상품에 대하여 무료 배송 및 기본 설치를 지원해 드리고 있습니다.
-                                    <br>
-                                    다만, 일부 도서 산간 지역 및 제품 특성(에어컨 및 대형 인치 TV 설치 등), 고객님의 설치 환경에 따라 추가 비용이 발생할 수 있으며 이는 고객 부담이니 유의하세요.
-                                </p>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 배송 및 설치비는 무료인가요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
+                                <p> 대부분의 상품에 대하여 무료 배송 및 기본 설치를 지원해 드리고 있습니다. <br> 다만, 일부 도서 산간 지역 및 제품 특성(에어컨 및 대형 인치
+                                    TV 설치 등), 고객님의 설치 환경에 따라 추가 비용이 발생할 수 있으며 이는 고객 부담이니 유의하세요. </p>
                             </div>
                         </div>
-                        <div class="machine-faq__item">
-                            <button type="button" class="machine-faq__title" aria-expanded="false">
-                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span> <span>Q. 설치 상품의 경우 사전 확인 사항이 있나요?</span>
-                            </button>
-                            <div class="machine-faq__content">
-                                <span class="blind">답변</span>
+                        <div class="machine-faq__item"> <button type="button" class="machine-faq__title" aria-expanded="false">
+                                <!--접근성: aria-expanded 추가--> <span class="blind">질문</span>
+                                <span>Q. 설치 상품의 경우 사전 확인 사항이 있나요?</span> </button>
+                            <div class="machine-faq__content"> <span class="blind">답변</span>
                                 <p>설치가 필요한 제품은 반드시 설치 환경을 확인해 주세요.</p>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-            <!--더 많은 정보-->
+            </div> <!--더 많은 정보-->
             <div class="machine-faq__other-content">
-                <div class="center">
-                    <!--수정-->
-                    <div class="img-content">
-                        <img src="/kr/story/faq/images/ovens-faq/faq-other-pc.png" class="pc-only" alt="alt">
-                        <img src="/kr/story/faq/images/ovens-faq/faq-other-mo.png" class="mo-only" alt="alt">
-                    </div>
-                    <!--// 수정-->
+                <div class="center"> <!--수정-->
+                    <div class="img-content"> <img src="/kr/story/faq/images/ovens-faq/faq-other-pc.png" class="pc-only" alt="alt"> <img
+                            src="/kr/story/faq/images/ovens-faq/faq-other-mo.png" class="mo-only" alt="alt"> </div> <!--// 수정-->
                     <div>
                         <h2>광파오븐에 대한 궁금증이 해결되셨나요?</h2>
-                        <p>
-                            더 많은 정보가 필요하시다면
-                            <br>
-                            아래 페이지를 이용해 주세요.
-                        </p>
-                        <div class="links">
-                            <a href="https://www.lge.co.kr/support/solutions"><span>스스로 해결 페이지 바로가기</span></a> <a href="https://www.lge.co.kr/microwaves-and-ovens?subCateId=CT50022012"><span>광파오븐 제품 보러가기</span></a>
+                        <p> 더 많은 정보가 필요하시다면 <br> 아래 페이지를 이용해 주세요. </p>
+                        <div class="links"> <a href="https://www.lge.co.kr/support/solutions"><span>스스로 해결 페이지
+                                    바로가기</span></a> <a href="https://www.lge.co.kr/microwaves-and-ovens?subCateId=CT50022012"><span>광파오븐 제품
+                                    보러가기</span></a> </div>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!--더 많은 스토리 보러가기-->
+                        </div>
+                        </div>
+        </section> <!--더 많은 스토리 보러가기-->
         <div id="review-area">
             <div class="review-wrap">
                 <h2>더 많은 스토리 보러가기</h2>
                 <div class="review-list">
                     <div class="swiper">
                         <div class="swiper-wrapper">
-                            <div class="swiper-slide">
-                                <a href="https://www.lge.co.kr/story/user-guide/thinq-discover-kitchen-040"><img src="/kr/story/faq/images/ovens-faq/faq_another_story_thumb_01.jpg" alt=""> <strong>오래 쓰는 광파오븐 깔끔 관리법</strong> <span>사용가이드</span></a>
-                            </div>
-                            <div class="swiper-slide">
-                                <a href="https://www.lge.co.kr/story/user-guide/oven-guide"><img src="/kr/story/faq/images/ovens-faq/faq_another_story_thumb_02.jpg" alt=""> <strong>LG 디오스 오브제컬렉션 광파오븐 기본 사용법</strong> <span>사용가이드</span></a>
-                            </div>
-                            <div class="swiper-slide">
-                                <a href="https://www.lge.co.kr/story/hands-on-reviews/lglife-blog-ovens-2"><img src="/kr/story/hands-on-reviews/lglife-review-blog/another_review_thumbs/another-review-ovens-2.jpg" alt=""> <strong>케어 서비스로 광파오븐을 더 깨끗하게 사용할 수 있어요</strong> <span>리뷰</span></a>
+                            <div class="swiper-slide"> <a href="https://www.lge.co.kr/story/user-guide/thinq-discover-kitchen-040"><img
+                                        src="/kr/story/faq/images/ovens-faq/faq_another_story_thumb_01.jpg" alt="">
+                                    <strong>오래 쓰는 광파오븐 깔끔 관리법</strong> <span>사용가이드</span></a> </div>
+                            <div class="swiper-slide"> <a href="https://www.lge.co.kr/story/user-guide/oven-guide"><img
+                                        src="/kr/story/faq/images/ovens-faq/faq_another_story_thumb_02.jpg" alt="">
+                                    <strong>LG 디오스 오브제컬렉션 광파오븐 기본 사용법</strong> <span>사용가이드</span></a> </div>
+                            <div class="swiper-slide"> <a href="https://www.lge.co.kr/story/hands-on-reviews/lglife-blog-ovens-2"><img
+                                        src="/kr/story/hands-on-reviews/lglife-review-blog/another_review_thumbs/another-review-ovens-2.jpg" alt="">
+                                    <strong>케어 서비스로 광파오븐을 더 깨끗하게 사용할 수 있어요</strong> <span>리뷰</span></a>
                             </div>
                         </div>
                     </div>
@@ -418,213 +537,8 @@
                 </div>
             </div>
         </div>
-    </div>
-    <!-- content wrap // -->
-
-    <!-- tablist controls ? -->
-    <script>
-        $(document).ready(function (){
-            function getFilterRoot($node) {
-                var $root = $node.parents().filter(function () {
-                    var $ancestor = $(this);
-                    return $ancestor.find('[data-filter]').length && $ancestor.find('[data-category]').length;
-                }).first();
-
-                return $root.length ? $root : $node.closest('.machine-faq__inner-content');
-            }
-
-            function applyFilter($btn) {
-                var $root = getFilterRoot($btn);
-                var filter = $btn.data('filter') || 'all';
-                var $filterButtons = $root.find('[data-filter]');
-                var $items = $root.find('[data-category]');
-
-                $filterButtons.attr('aria-pressed', 'false');
-                $btn.attr('aria-pressed', 'true');
-
-                $items.each(function () {
-                    var $item = $(this);
-                    var isVisible = filter === 'all' || $item.data('category') === filter;
-                    $item.attr('hidden', isVisible ? null : '');
-
-                    if (!isVisible && $item.hasClass('active')) {
-                        $item.removeClass('active');
-                        $item.find('.machine-faq__title').attr('aria-expanded', 'false');
-                    }
-                });
-            }
-
-            function tapAction() {
-                var $innerContent = $('.machine-faq__inner-content');
-                var $tabButton = $('.machine-faq__tap button');
-
-                $innerContent.eq(0).addClass('show');
-                $tabButton.eq(0).addClass('active');
-
-                $tabButton.on('click', function () {
-                    $innerContent.removeClass('show');
-                    $tabButton.removeClass('active').attr('aria-selected', false);
-                    $(this).addClass('active').attr('aria-selected', true);
-
-                    var $targetScope = $('.machine-faq__inner-content--' + $(this).data('content'));
-                    $targetScope.addClass('show');
-
-                    var $targetBtn = $targetScope
-                        .find('[data-filter][aria-pressed="true"], [data-filter="all"]')
-                        .first();
-
-                    if ($targetBtn.length) applyFilter($targetBtn);
-                });
-            }
-
-            function subTabDragScroll() {
-                $('.machine-faq__sub-tab').each(function () {
-                    var $el = $(this);
-                    var el = this;
-                    var activePointerId = null;
-                    var startX = 0;
-                    var startScroll = 0;
-                    var dragMoved = false;
-                    var threshold = 4;
-
-                    function canScroll() {
-                        return el.scrollWidth > el.clientWidth + 1;
-                    }
-
-                    function pointerFrom(e) {
-                        return e.originalEvent || e;
-                    }
-
-                    $el
-                        .on('pointerdown.subTabDrag', function (e) {
-                            var p = pointerFrom(e);
-                            if (!canScroll()) return;
-                            if (p.pointerType === 'mouse' && p.button !== 0) return;
-
-                            activePointerId = p.pointerId;
-                            startX = p.clientX;
-                            startScroll = el.scrollLeft;
-                            dragMoved = false;
-                            $el.css('cursor', 'grabbing');
-
-                            try {
-                                el.setPointerCapture(p.pointerId);
-                            } catch (err) {}
-                        })
-                        .on('pointerup.subTabDrag pointercancel.subTabDrag', function (e) {
-                            var p = pointerFrom(e);
-                            if (activePointerId === null || p.pointerId !== activePointerId) return;
-
-                            activePointerId = null;
-                            $el.css('cursor', '');
-
-                            try {
-                                el.releasePointerCapture(p.pointerId);
-                            } catch (err) {}
-
-                            if (dragMoved) {
-                                $el.attr('data-suppress-click', '1');
-                                window.setTimeout(function () {
-                                    $el.removeAttr('data-suppress-click');
-                                }, 50);
-                            }
-                        });
-
-                    el.addEventListener(
-                        'pointermove',
-                        function (e) {
-                            if (activePointerId === null || e.pointerId !== activePointerId) return;
-
-                            var dx = e.clientX - startX;
-                            if (Math.abs(dx) > threshold) {
-                                dragMoved = true;
-                                el.scrollLeft = startScroll - dx;
-                                e.preventDefault();
-                            }
-                        },
-                        { passive: false }
-                    );
-
-                    el.addEventListener(
-                        'click',
-                        function (e) {
-                            if ($el.attr('data-suppress-click')) {
-                                e.preventDefault();
-                                e.stopPropagation();
-                            }
-                        },
-                        true
-                    );
-                });
-            }
-
-            function filterAction() {
-                $('.machine-faq').on('click.filterAction', '.machine-faq__sub-tab button', function () {
-                    applyFilter($(this));
-                });
-
-                var $initialScope = $('.machine-faq__inner-content.show').first();
-                var $initialBtn = $initialScope.find('[data-filter][aria-pressed="true"]').first();
-                if ($initialBtn.length) applyFilter($initialBtn);
-            }
-
-            function accordionAction() {
-                $('.machine-faq__title').on('click', function () {
-                    if ($(this).closest('.machine-faq__item').hasClass('active')) {
-                        $(this).closest('.machine-faq__item').removeClass('active');
-                        $(this).attr('aria-expanded', false);
-                    } else {
-                        $('.machine-faq__item').removeClass('active');
-                        $('.machine-faq__title').attr('aria-expanded', false);
-                        $(this).closest('.machine-faq__item').addClass('active');
-                        $(this).attr('aria-expanded', true);
-                    }
-
-                    if ($('.machine-faq')[0].clientWidth < 1024) {
-                        window.scroll({
-                            top: $(this).closest('.machine-faq__item')[0].offsetTop - 50,
-                            behavior: 'smooth'
-                        });
-                    }
-                });
-            }
-
-            function makeSwiper() {
-                var reviewSwiper = new Swiper('.review-list .swiper', {
-                    slidesPerView: 2.1,
-                    spaceBetween: 10,
-                    navigation: {
-                        nextEl: '.review-list .swiper-button-next',
-                        prevEl: '.review-list .swiper-button-prev'
-                    },
-                    pagination: {
-                        el: '.review-list .swiper-pagination',
-                        clickable: true
-                    },
-                    a11y: {
-                        firstSlideMessage: '첫번째',
-                        lastSlideMessage: '마지막',
-                        prevSlideMessage: '이전',
-                        nextSlideMessage: '다음',
-                        paginationBulletMessage: '{{index}}번째',
-                        slideLabelMessage: '{{index}}번째 / 총 {{slidesLength}}개'
-                    },
-                    breakpoints: {
-                        1024: {
-                            slidesPerView: 3,
-                            spaceBetween: 40
-                        }
-                    }
-                });
-            }
-
-            tapAction();
-            filterAction();
-            accordionAction();
-            subTabDragScroll();
-            makeSwiper();
-        });
-    </script>
+    </div> <!-- content wrap // --> <!-- tablist controls ? -->
+    <script>        $(document).ready(function () { function getFilterRoot($node) { var $root = $node.parents().filter(function () { var $ancestor = $(this); return $ancestor.find('[data-filter]').length && $ancestor.find('[data-category]').length; }).first(); return $root.length ? $root : $node.closest('.machine-faq__inner-content'); } function applyFilter($btn) { var $root = getFilterRoot($btn); var filter = $btn.data('filter') || 'all'; var $filterButtons = $root.find('[data-filter]'); var $items = $root.find('[data-category]'); $filterButtons.attr('aria-pressed', 'false'); $btn.attr('aria-pressed', 'true'); $items.each(function () { var $item = $(this); var isVisible = filter === 'all' || $item.data('category') === filter; $item.attr('hidden', isVisible ? null : ''); if (!isVisible && $item.hasClass('active')) { $item.removeClass('active'); $item.find('.machine-faq__title').attr('aria-expanded', 'false'); } }); } function tapAction() { var $innerContent = $('.machine-faq__inner-content'); var $tabButton = $('.machine-faq__tap button'); $innerContent.eq(0).addClass('show'); $tabButton.eq(0).addClass('active'); $tabButton.on('click', function () { $innerContent.removeClass('show'); $tabButton.removeClass('active').attr('aria-selected', false); $(this).addClass('active').attr('aria-selected', true); var $targetScope = $('.machine-faq__inner-content--' + $(this).data('content')); $targetScope.addClass('show'); var $targetBtn = $targetScope.find('[data-filter][aria-pressed="true"], [data-filter="all"]').first(); if ($targetBtn.length) applyFilter($targetBtn); }); } function subTabDragScroll() { $('.machine-faq__sub-tab').each(function () { var $el = $(this); var el = this; var activePointerId = null; var startX = 0; var startScroll = 0; var dragMoved = false; var threshold = 4; function canScroll() { return el.scrollWidth > el.clientWidth + 1; } function pointerFrom(e) { return e.originalEvent || e; } $el.on('pointerdown.subTabDrag', function (e) { var p = pointerFrom(e); if (!canScroll()) return; if (p.pointerType === 'mouse' && p.button !== 0) return; activePointerId = p.pointerId; startX = p.clientX; startScroll = el.scrollLeft; dragMoved = false; $el.css('cursor', 'grabbing'); try { el.setPointerCapture(p.pointerId); } catch (err) { } }).on('pointerup.subTabDrag pointercancel.subTabDrag', function (e) { var p = pointerFrom(e); if (activePointerId === null || p.pointerId !== activePointerId) return; activePointerId = null; $el.css('cursor', ''); try { el.releasePointerCapture(p.pointerId); } catch (err) { } if (dragMoved) { $el.attr('data-suppress-click', '1'); window.setTimeout(function () { $el.removeAttr('data-suppress-click'); }, 50); } }); el.addEventListener('pointermove', function (e) { if (activePointerId === null || e.pointerId !== activePointerId) return; var dx = e.clientX - startX; if (Math.abs(dx) > threshold) { dragMoved = true; el.scrollLeft = startScroll - dx; e.preventDefault(); } }, { passive: false }); el.addEventListener('click', function (e) { if ($el.attr('data-suppress-click')) { e.preventDefault(); e.stopPropagation(); } }, true); }); } function filterAction() { $('.machine-faq').on('click.filterAction', '.machine-faq__sub-tab button', function () { applyFilter($(this)); }); var $initialScope = $('.machine-faq__inner-content.show').first(); var $initialBtn = $initialScope.find('[data-filter][aria-pressed="true"]').first(); if ($initialBtn.length) applyFilter($initialBtn); } function accordionAction() { $('.machine-faq__title').on('click', function () { if ($(this).closest('.machine-faq__item').hasClass('active')) { $(this).closest('.machine-faq__item').removeClass('active'); $(this).attr('aria-expanded', false); } else { $('.machine-faq__item').removeClass('active'); $('.machine-faq__title').attr('aria-expanded', false); $(this).closest('.machine-faq__item').addClass('active'); $(this).attr('aria-expanded', true); } if ($('.machine-faq')[0].clientWidth < 1024) { window.scroll({ top: $(this).closest('.machine-faq__item')[0].offsetTop - 50, behavior: 'smooth' }); } }); } function makeSwiper() { var reviewSwiper = new Swiper('.review-list .swiper', { slidesPerView: 2.1, spaceBetween: 10, navigation: { nextEl: '.review-list .swiper-button-next', prevEl: '.review-list .swiper-button-prev' }, pagination: { el: '.review-list .swiper-pagination', clickable: true }, a11y: { firstSlideMessage: '첫번째', lastSlideMessage: '마지막', prevSlideMessage: '이전', nextSlideMessage: '다음', paginationBulletMessage: '{{index}}번째', slideLabelMessage: '{{index}}번째 / 총 {{slidesLength}}개' }, breakpoints: { 1024: { slidesPerView: 3, spaceBetween: 40 } } }); } tapAction(); filterAction(); accordionAction(); subTabDragScroll(); makeSwiper(); });    </script>
     <!-- tablist controls // -->
 
 <!-- CMS 등록 내용 //-->

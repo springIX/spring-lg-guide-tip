@@ -693,6 +693,37 @@
   margin-top: 24px;
 }
 
+.machine-faq__table-wrap {
+  margin-top:16px;
+  max-width: 800px;
+  overflow-x: auto;
+  margin-bottom: 16px;
+}
+.machine-faq__table-wrap:focus {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+.machine-faq__table-wrap table {
+  width: 100%;
+  min-width: 550px;
+  border-collapse: collapse;
+}
+.machine-faq__table-wrap th,
+.machine-faq__table-wrap td {
+  padding: 8px 10px;
+  border: thin solid #000;
+  color: #222;
+  text-align: left;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.machine-faq__table-wrap thead th {
+  background-color: #e2e2e2;
+}
+.machine-faq__table-wrap tbody th {
+  font-weight: normal;
+}
+
 .machine-faq__inner-content--robot .machine-faq__note-heading,
 .machine-faq--wash-machines .machine-faq__note-heading,
 .machine-faq__inner-content--product .machine-faq__note-heading,
