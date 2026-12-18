@@ -16,7 +16,73 @@
       "#INSPIRATION",
       "#BANNER",
     ];
-    var lastScrollTop = 0;
+    var mobileViewport = window.matchMedia("(max-width: 767px)");
+    var mobileHeader = document.querySelector("header.header.gnb-new-mo") ||
+      document.querySelector("header.header");
+    var backBar = mobileHeader && mobileHeader.querySelector(".mobile-nav-wrap.sub-renew-nav-wrap");
+    var offsetSource = backBar || mobileHeader;
+    var $peopleList = $("#designlg #INTERVIEW .inwrap .people-list");
+    var movingHeaders = new Set();
+    var offsetFrame = 0;
+
+    function getMobileHeaderBottom() {
+      if (!mobileViewport.matches || !offsetSource) return 0;
+
+      var style = window.getComputedStyle(offsetSource);
+      var rect = offsetSource.getBoundingClientRect();
+      if (!rect.height || style.visibility !== "visible" || rect.top >= window.innerHeight) return 0;
+      if (style.position !== "fixed" && rect.top > 0) return 0;
+
+      return Math.max(0, rect.bottom);
+    }
+
+    function syncStickyOffset() {
+      if (offsetFrame) return;
+      offsetFrame = window.requestAnimationFrame(function () {
+        offsetFrame = 0;
+        var topGap = getMobileHeaderBottom();
+
+        $nav.css("top", topGap + "px");
+        $peopleList.css("top", mobileViewport.matches ? (topGap + ($nav.outerHeight() || 0)) + "px" : "48px");
+
+        // Match the rendered header position throughout its CSS transition.
+        if (mobileViewport.matches && movingHeaders.size) syncStickyOffset();
+      });
+    }
+
+    function onHeaderTransition(event) {
+      if (event.propertyName !== "top" || (event.target !== mobileHeader && event.target !== offsetSource)) return;
+
+      if (event.type === "transitionrun") {
+        movingHeaders.add(event.target);
+      } else {
+        movingHeaders.delete(event.target);
+      }
+      syncStickyOffset();
+    }
+
+    if (mobileHeader) {
+      if (typeof MutationObserver !== "undefined") {
+        var headerObserver = new MutationObserver(syncStickyOffset);
+        var attributes = {
+          attributes: true,
+          attributeFilter: ["class", "style"]
+        };
+        headerObserver.observe(mobileHeader, attributes);
+        if (backBar) headerObserver.observe(backBar, attributes);
+      }
+      if (typeof ResizeObserver !== "undefined") {
+        var sizeObserver = new ResizeObserver(syncStickyOffset);
+        sizeObserver.observe(offsetSource);
+        if ($nav.length) sizeObserver.observe($nav[0]);
+      }
+      mobileHeader.addEventListener("transitionrun", onHeaderTransition);
+      mobileHeader.addEventListener("transitionend", onHeaderTransition);
+      mobileHeader.addEventListener("transitioncancel", onHeaderTransition);
+    }
+
+    $(window).on("resize", syncStickyOffset);
+    syncStickyOffset();
     var navScrollTimer = 0;
 
     function setActiveNav(target) {
@@ -182,55 +248,7 @@
         }
       }
 
-      // ===========================
-      // 3) Sticky nav top offset control
-      // ===========================
-      var st = wTop;
-      var topGap = 0;
-      var currentURL = window.location.href;
-      var isMobile = window.innerWidth < 768; // mobile breakpoint check
-
-      if (st > lastScrollTop) {
-        // Scrolling down: keep nav pinned to top.
-        topGap = 0;
-      } else {
-        // Scrolling up: restore top gap on mobile if needed.
-        if (isMobile) {
-          // Mobile behavior by environment (stg/prod).
-          if (currentURL.startsWith("https://wwwstg.lge.co.kr/")) {
-            // STG URL branch
-            if ($("header.header").length) {
-              // topGap = $('header').height() + $('.hello-bar-wrap.hello-app').height();
-              topGap = $("header").height();
-            } else {
-              topGap = 0;
-            }
-          } else {
-            // PROD URL branch
-            if ($("header.header").length) {
-              topGap = $("header").height();
-            } else {
-              topGap = 0;
-            }
-          }
-        } else {
-          // Desktop: no additional top gap.
-          topGap = 0;
-        }
-      }
-
-      $nav.css("top", topGap + "px");
-      if (isMobile) {
-        $("#designlg #INTERVIEW .inwrap .people-list").css(
-          "top",
-          topGap + $nav.height() + "px",
-        );
-        // $("#designlg #INTERVIEW .inwrap .people-list").css("top", "40px");
-      } else {
-        $("#designlg #INTERVIEW .inwrap .people-list").css("top", "48px");
-      }
-
-      lastScrollTop = st;
+      syncStickyOffset();
     });
 
     // Initialize once so nav/article states are correct on first paint.

@@ -10,7 +10,73 @@
     var $nav = $('#designlg nav[aria-label="본문 섹션 탐색"]');
     var $links = $nav.find('a');
     var sections = ['#STORY', '#DESIGN', '#INTERVIEW', '#INSPIRATION', '#BANNER'];
-    var lastScrollTop = 0;
+    var mobileViewport = window.matchMedia('(max-width: 767px)');
+    var mobileHeader = document.querySelector('header.header.gnb-new-mo') ||
+      document.querySelector('header.header');
+    var backBar = mobileHeader && mobileHeader.querySelector('.mobile-nav-wrap.sub-renew-nav-wrap');
+    var offsetSource = backBar || mobileHeader;
+    var $interviewInfo = $('#INTERVIEW .interview-list .interview-info');
+    var movingHeaders = new Set();
+    var offsetFrame = 0;
+
+    function getMobileHeaderBottom() {
+      if (!mobileViewport.matches || !offsetSource) return 0;
+
+      var style = window.getComputedStyle(offsetSource);
+      var rect = offsetSource.getBoundingClientRect();
+      if (!rect.height || style.visibility !== 'visible' || rect.top >= window.innerHeight) return 0;
+      if (style.position !== 'fixed' && rect.top > 0) return 0;
+
+      return Math.max(0, rect.bottom);
+    }
+
+    function syncStickyOffset() {
+      if (offsetFrame) return;
+      offsetFrame = window.requestAnimationFrame(function() {
+        offsetFrame = 0;
+        var topGap = getMobileHeaderBottom();
+
+        $nav.css('top', topGap + 'px');
+        $interviewInfo.css('top', mobileViewport.matches ? (topGap + ($nav.outerHeight() || 0)) + 'px' : $nav.height() + 'px');
+
+        // Match the rendered header position throughout its CSS transition.
+        if (mobileViewport.matches && movingHeaders.size) syncStickyOffset();
+      });
+    }
+
+    function onHeaderTransition(event) {
+      if (event.propertyName !== 'top' || (event.target !== mobileHeader && event.target !== offsetSource)) return;
+
+      if (event.type === 'transitionrun') {
+        movingHeaders.add(event.target);
+      } else {
+        movingHeaders.delete(event.target);
+      }
+      syncStickyOffset();
+    }
+
+    if (mobileHeader) {
+      if (typeof MutationObserver !== 'undefined') {
+        var headerObserver = new MutationObserver(syncStickyOffset);
+        var attributes = {
+          attributes: true,
+          attributeFilter: ['class', 'style']
+        };
+        headerObserver.observe(mobileHeader, attributes);
+        if (backBar) headerObserver.observe(backBar, attributes);
+      }
+      if (typeof ResizeObserver !== 'undefined') {
+        var sizeObserver = new ResizeObserver(syncStickyOffset);
+        sizeObserver.observe(offsetSource);
+        if ($nav.length) sizeObserver.observe($nav[0]);
+      }
+      mobileHeader.addEventListener('transitionrun', onHeaderTransition);
+      mobileHeader.addEventListener('transitionend', onHeaderTransition);
+      mobileHeader.addEventListener('transitioncancel', onHeaderTransition);
+    }
+
+    $(window).on('resize', syncStickyOffset);
+    syncStickyOffset();
 
     function setActiveNav(target) {
       if (!target) return;
@@ -85,43 +151,7 @@
       }
 
 
-      //nav 위치
-      var st = $(this).scrollTop();
-      var topGap = 0;
-      var currentURL = window.location.href;
-      var isMobile = window.innerWidth < 768; // 모바일 기준
-      
-      if (st > lastScrollTop) {
-        // ▼ 스크롤 내리는 중 — header 숨김 상태라 topGap = 0
-        topGap = 0;
-      } else {
-        // ▲ 스크롤 올리는 중
-        if (isMobile) {
-          //모바일일 때만 처리
-          if (currentURL.startsWith('https://wwwstg.lge.co.kr/')) {
-            // 스테이징 URL인 경우
-            if ($('header.header').length) {
-              topGap = $('header').height() + $('.hello-bar-wrap.hello-app').height();
-            } else {
-              topGap = 0;
-            }
-          } else {
-            // 일반 모바일일 경우
-            if ($('header.header').length) {
-              topGap = $('header').height();
-            } else {
-              topGap = 0;
-            }
-          }
-        } else {
-          // 웹일 때는 항상 0
-          topGap = 0;
-        }
-      }
-
-      $nav.css('top', topGap + 'px');
-      $('#INTERVIEW .interview-list .interview-info').css('top', topGap + $nav.height()+'px');
-      lastScrollTop = st;
+      syncStickyOffset();
     });
 
     // 초기 상태에서도 aria-current 동기화
